@@ -1,0 +1,15 @@
+{
+  "_comment": "Strings this static site needs that the app's locales do not have: the theme switch labels. Merged on top of the Endeal locales by tools/merge-locales.js.",
+  "ka": {
+    "nav.theme.light": "ნათელი თემა",
+    "nav.theme.dark": "მუქი თემა"
+  },
+  "en": {
+    "nav.theme.light": "Light theme",
+    "nav.theme.dark": "Dark theme"
+  },
+  "ru": {
+    "nav.theme.light": "Светлая тема",
+    "nav.theme.dark": "Тёмная тема"
+  }
+}

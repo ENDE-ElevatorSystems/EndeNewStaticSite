@@ -1,0 +1,15 @@
+{
+  "name": "endeal-public-pages",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static Endeal public pages (main, about us, legal) in Georgian, English and Russian, for GitHub Pages.",
+  "scripts": {
+    "build": "node tools/build-css.js && node tools/build.js",
+    "build:css": "node tools/build-css.js",
+    "build:html": "node tools/build.js",
+    "sync:strings": "node tools/dump-additions.js && node tools/merge-locales.js",
+    "sync:skyline": "node tools/build-skyline.js",
+    "serve": "python -m http.server 8099 --bind 127.0.0.1"
+  },
+  "license": "UNLICENSED"
+}

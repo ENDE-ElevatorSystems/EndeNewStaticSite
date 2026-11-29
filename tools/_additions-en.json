@@ -1,0 +1,258 @@
+{
+  "about-us-title": "About Us",
+  "about": {
+    "services": "See our services",
+    "next": {
+      "title": "How residents join",
+      "text": "Find your building by its ID, create an account, add your apartments and confirm by SMS. It takes a few minutes."
+    }
+  },
+  "tos": {
+    "eyebrow": "Legal",
+    "readingTime": "{{ count }} min read",
+    "sections_one": "{{ count }} section",
+    "sections_other": "{{ count }} sections",
+    "contents": "Contents",
+    "related": "Other documents",
+    "backToTop": "Back to top",
+    "read": "Read",
+    "required": "Accept all four to continue."
+  },
+  "nav": {
+    "label": "Main",
+    "logo": "EndDeal home",
+    "language": "Language",
+    "menu": "Menu",
+    "cabinet": "Cabinet",
+    "skip": "Skip to content"
+  },
+  "footer": {
+    "tagline": "Building maintenance and management for multi-apartment residential complexes in Georgia.",
+    "account": {
+      "label": "Account"
+    },
+    "copyright": "© {{ year }} EndDeal LLC. All rights reserved."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Building management in Georgia",
+      "title": "A new standard for managing your building",
+      "lead": "EndDeal brings maintenance, security, payments and resident communication for multi-apartment buildings into one place: professional, transparent and online.",
+      "register": "Register your apartment",
+      "how": "How it works",
+      "registered": "Already registered?",
+      "login": "Log in to your cabinet",
+      "points": {
+        "maintenance": "Elevator and building maintenance",
+        "payments": "Online payments and a transparent budget",
+        "community": "Polls and a chat for the whole building"
+      }
+    },
+    "services": {
+      "eyebrow": "Services",
+      "title": "Everything your building needs, from one company",
+      "lead": "We go beyond traditional building management: day-to-day operation, technical maintenance, security, digital management and communication with residents work as one system.",
+      "items": {
+        "maintenance": {
+          "title": "Technical maintenance",
+          "text": "Elevators and building systems looked after by the team that installs them, with preventive checks that stop breakdowns before they start."
+        },
+        "security": {
+          "title": "Security systems",
+          "text": "Intercoms, access cards and entrance security, managed in one place instead of by a dozen contractors."
+        },
+        "digital": {
+          "title": "Digital management",
+          "text": "Payments, documents and building information in an online cabinet that every resident can open, any time."
+        },
+        "communication": {
+          "title": "Resident communication",
+          "text": "Announcements and a building chat keep every resident informed, not just the ones at the meeting."
+        },
+        "transparency": {
+          "title": "Transparent expenses",
+          "text": "See where every lari goes: the building budget, each payment and its history, open to all residents."
+        },
+        "decisions": {
+          "title": "Faster decisions",
+          "text": "Online polls and approvals replace chasing signatures door to door. Results are counted automatically."
+        }
+      }
+    },
+    "cabinet": {
+      "eyebrow": "The EndDeal cabinet",
+      "title": "Your building, in your pocket",
+      "lead": "Every resident gets a personal cabinet. Everything about the building is in one place, open from a phone or a computer.",
+      "features": {
+        "payments": {
+          "title": "Payments and budget",
+          "text": "Pay for services online and follow the building budget month by month."
+        },
+        "polls": {
+          "title": "Polls",
+          "text": "Vote on building decisions from your phone and see the result as soon as it closes."
+        },
+        "chat": {
+          "title": "Building chat",
+          "text": "One conversation for neighbours and management, with photos and voice messages."
+        },
+        "cards": {
+          "title": "Access cards",
+          "text": "Order elevator cards, wristbands and stickers straight from the cabinet."
+        }
+      },
+      "mock": {
+        "budget": "Budget",
+        "payments": "Payments",
+        "polls": "Polls",
+        "chat": "Chat",
+        "neighbours": "Neighbours",
+        "budgetTitle": "Building budget",
+        "pollTag": "Poll",
+        "pollTitle": "Replace the entrance door",
+        "pollProgress": "21 of 32 apartments voted",
+        "paid": "Paid",
+        "paymentTitle": "Monthly service fee"
+      }
+    },
+    "how": {
+      "eyebrow": "How it works",
+      "title": "Join in four steps",
+      "lead": "Registration takes a few minutes. All you need is your building ID and your phone.",
+      "start": "Start registration",
+      "steps": {
+        "building": {
+          "title": "Find your building",
+          "text": "Start with your building ID."
+        },
+        "account": {
+          "title": "Create your account",
+          "text": "Your name, personal ID, phone number and email."
+        },
+        "apartments": {
+          "title": "Add your apartments",
+          "text": "Floor, number and size of each one, then accept the terms."
+        },
+        "confirm": {
+          "title": "Confirm by SMS",
+          "text": "Enter the code we text you and your cabinet is ready."
+        }
+      }
+    },
+    "why": {
+      "eyebrow": "Why EndDeal",
+      "title": "Built on years of hands-on experience",
+      "lead": "Over hundreds of projects installing and maintaining elevators, we saw that the hardest part is not putting a building into operation. It is managing it afterwards. EndDeal was created to solve exactly that.",
+      "items": {
+        "decisions": {
+          "problem": "Decisions that drag on for months",
+          "solution": "Online polls with results counted automatically"
+        },
+        "expenses": {
+          "problem": "Expenses nobody can see",
+          "solution": "A building budget open to every resident"
+        },
+        "chairpersons": {
+          "problem": "Chairpersons buried in day-to-day matters",
+          "solution": "Professionals who handle the routine"
+        },
+        "signatures": {
+          "problem": "Signatures collected door to door",
+          "solution": "Approvals given in the cabinet"
+        },
+        "communication": {
+          "problem": "Residents who never hear the news",
+          "solution": "One chat and announcements for the whole building"
+        },
+        "maintenance": {
+          "problem": "Costly repairs after something breaks",
+          "solution": "Preventive maintenance on a schedule"
+        }
+      }
+    },
+    "contact": {
+      "title": "Talk to us about your building",
+      "lead": "Questions about EndDeal or about joining? Write, call or visit our office.",
+      "email": "Email",
+      "phone": "Phone",
+      "office": "Office",
+      "map": "Open in Google Maps",
+      "newTab": "(opens in a new tab)"
+    },
+    "final": {
+      "title": "Bring your building to EndDeal",
+      "lead": "Register your apartment and see your building the way it should be managed.",
+      "titleIn": "Your cabinet is waiting",
+      "leadIn": "Payments, polls and the building chat are one click away."
+    },
+    "meta": {
+      "title": "Building management in Georgia"
+    }
+  },
+  "register": {
+    "steps": {
+      "label": "Registration progress",
+      "building": "Building",
+      "account": "Account",
+      "apartments": "Apartments",
+      "confirm": "Confirm",
+      "done": "(done)",
+      "current": "(current step)",
+      "count": "Step {{ current }} of {{ total }}"
+    },
+    "needs": {
+      "title": "What you'll need",
+      "building": "Your building ID",
+      "id": "Your personal ID number (11 digits)",
+      "phone": "A mobile phone for the SMS code",
+      "apartments": "Floor, number and size of each apartment",
+      "note": "Already have an account? Use Login at the top of the page."
+    },
+    "building": {
+      "title": "Find your building",
+      "lead": "Enter the ID of your building to start. Every resident of the building uses the same ID.",
+      "hint": "Don't know your building ID? Contact us and we'll help you find it.",
+      "submit": "Find building"
+    },
+    "account": {
+      "title": "Create your account",
+      "lead": "You will use your personal ID and this password to log in.",
+      "building": "Building {{ code }}",
+      "change": "Change",
+      "passwordHint": "At least 8 characters, including a number."
+    },
+    "apartments": {
+      "title": "Add your apartments",
+      "lead": "Tell us which apartments are yours, answer two questions about the building and accept the terms."
+    },
+    "sections": {
+      "apartments": "Apartments",
+      "building": "Your building"
+    },
+    "confirm": {
+      "title": "Confirm your phone number",
+      "lead": "We sent a 4-digit code by SMS to",
+      "codeLabel": "Confirmation code",
+      "noCode": "Didn't get it?",
+      "submit": "Confirm and finish"
+    },
+    "form": {
+      "subscription": {
+        "type": "How should the subscription cost be distributed among customers?"
+      }
+    },
+    "successLead": "Your account is ready and you are logged in.",
+    "copy": "Copy",
+    "copied": "Copied",
+    "nextLabel": "In your cabinet",
+    "next": {
+      "payments": "See your payments and the building budget",
+      "polls": "Vote in the building's polls",
+      "chat": "Say hello in the building chat"
+    }
+  },
+  "password": {
+    "show": "Show password",
+    "hide": "Hide password"
+  }
+}

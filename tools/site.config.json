@@ -1,0 +1,15 @@
+{
+  "siteUrl": "",
+  "appUrl": "https://endeal.ge",
+  "contactEmail": "",
+  "contactPhoneDisplay": "032 200 11 11",
+  "contactPhoneHref": "tel:+995322001111",
+  "contactMapUrl": "https://maps.app.goo.gl/MdGGYcoNe3Sxda3s6",
+  "languages": ["ka", "en", "ru"],
+  "defaultLanguage": "ka",
+  "_notes": {
+    "siteUrl": "Where the site will live, e.g. https://user.github.io/repo. Leave empty and the build skips canonical/hreflang/sitemap.",
+    "appUrl": "Where the real Endeal app runs. Login / Register / Cabinet actions point there.",
+    "contactEmail": "Public contact address shown on the pages. Empty: the build takes the one the privacy policy names (or set ENDEAL_CONTACT_EMAIL)."
+  }
+}
