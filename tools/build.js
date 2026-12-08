@@ -4,7 +4,7 @@
 // The markup follows the redesigned components (Nav, Footer, MainPage,
 // ContactSection, TosDocument, AboutUs) from the Endeal Pages Redesign, with
 // one difference: this site has no running app, so every action that used to
-// call a route is a link to the app instead.
+// call a route is a link to the app instead. This is round 10 of the review.
 
 const fs = require('fs')
 const path = require('path')
@@ -39,36 +39,70 @@ const LANG_NAMES = { ka: 'ქართული', en: 'English', ru: 'Русск
 const HTML_LANG = { ka: 'ka', en: 'en', ru: 'ru' }
 const OG_LOCALE = { ka: 'ka_GE', en: 'en_US', ru: 'ru_RU' }
 
-// --- content tables, as in repo/src/pages/MainPage.tsx -----------------------
+// --- content tables, as in the redesign's MainPage and landing components ---
 
 const HERO_POINTS = ['maintenance', 'payments', 'community']
 
-const SERVICES = [
-  { key: 'maintenance', icon: 'wrench' },
-  { key: 'security', icon: 'shield' },
-  { key: 'digital', icon: 'dashboard' },
-  { key: 'communication', icon: 'chat' },
-  { key: 'transparency', icon: 'receipt' },
-  { key: 'decisions', icon: 'ballot' },
-]
-
-const CABINET_FEATURES = [
-  { key: 'payments', icon: 'chart' },
-  { key: 'polls', icon: 'ballot' },
-  { key: 'chat', icon: 'chat' },
-  { key: 'cards', icon: 'card' },
-]
-
-const STEPS = [
+// components/landing/AppShowcase.tsx
+const SCREENS = [
+  { key: 'home', icon: 'home' },
+  { key: 'code', icon: 'key' },
   { key: 'building', icon: 'building' },
-  { key: 'account', icon: 'user' },
-  { key: 'apartments', icon: 'home' },
-  { key: 'confirm', icon: 'phone' },
+  { key: 'chats', icon: 'chat' },
 ]
+const SHOWCASE_BARS = [42, 60, 36, 70, 52, 84, 64, 92]
+
+// components/landing/HowItWorks.tsx
+const PROCESS = [
+  { key: 'request', icon: 'send' },
+  { key: 'contact', icon: 'phone' },
+  { key: 'study', icon: 'search' },
+  { key: 'presentation', icon: 'presentation' },
+  { key: 'agreement', icon: 'seal' },
+  { key: 'join', icon: 'users' },
+]
+const REGISTER_STEPS = ['building', 'account', 'apartments', 'confirm']
+
+// constants/services.ts
+const SERVICE_LIST = [
+  { key: 'lift', icon: 'elevator', warranty: true },
+  { key: 'pump', icon: 'droplet', warranty: true },
+  { key: 'lighting', icon: 'bulb', warranty: true },
+  { key: 'cleaning', icon: 'sparkle', warranty: false },
+  { key: 'cctv', icon: 'camera', warranty: true },
+  { key: 'electrical', icon: 'bolt', warranty: true },
+  { key: 'plumbing', icon: 'pipe', warranty: true },
+  { key: 'yard', icon: 'tree', warranty: false },
+  { key: 'lawn', icon: 'leaf', warranty: false },
+  { key: 'barrier', icon: 'barrier', warranty: true },
+  { key: 'security', icon: 'shield', warranty: false },
+]
+const ONE_OFF_WORKS = ['door', 'barrier', 'garage', 'parking', 'cameras', 'handyman']
+const PACKAGES = [
+  { key: 'econom', price: '35 ₾', fee: '7%', featured: false, features: ['door', 'access', 'budget', 'payments'] },
+  { key: 'premium', price: '25 ₾', fee: '10%', featured: true, features: ['plus', 'install', 'assistant', 'handyman'] },
+  { key: 'luxury', price: null, fee: null, featured: false, features: ['manager', 'assistant', 'repairs', 'legal'] },
+]
+const PREMIUM_APP_PRICE = '3 ₾'
+
+// components/landing/PremiumModal.tsx
+const PREMIUM_FEATURES = [
+  { key: 'budget', icon: 'chart' },
+  { key: 'oneClick', icon: 'key' },
+  { key: 'code4', icon: 'hash' },
+  { key: 'qr', icon: 'qr' },
+  { key: 'meeting', icon: 'presentation' },
+  { key: 'groups', icon: 'chat' },
+  { key: 'neighbours', icon: 'users' },
+  { key: 'polls', icon: 'ballot' },
+]
+
+// constants/apps.ts: placeholders (the stores' home pages) until the app is published.
+const APPS = { appStore: config.appStoreUrl, googlePlay: config.googlePlayUrl }
 
 const SOLUTIONS = ['decisions', 'expenses', 'chairpersons', 'signatures', 'communication', 'maintenance']
 
-const BUDGET_BARS = [46, 62, 38, 70, 54, 82, 66, 58, 74, 50, 88, 64]
+const PHONE_LENGTH = 9
 
 const PAGES = [
   { id: 'main', file: 'index.html' },
@@ -164,7 +198,8 @@ const absoluteUrl = (lng, file) => {
 const navLinks = (t, p, pageId) => [
   { key: 'home', href: p.page('index.html'), label: t('nav.home'), current: pageId === 'main' },
   { key: 'services', href: `${p.page('index.html')}#services`, label: t('nav.services') },
-  { key: 'products', href: `${p.page('index.html')}#cabinet`, label: t('nav.products') },
+  { key: 'packages', href: `${p.page('index.html')}#packages`, label: t('nav.packages') },
+  { key: 'app', href: `${p.page('index.html')}#app`, label: t('nav.app') },
   { key: 'about', href: p.page('about-us.html'), label: t('nav.about.us'), current: pageId === 'about-us' },
   { key: 'contact', href: `${p.page('index.html')}#contact`, label: t('nav.contact') },
 ]
@@ -248,7 +283,8 @@ const renderFooter = (lng, t, p) => {
   const company = [
     `<a href="${p.page('about-us.html')}">${t('nav.about.us')}</a>`,
     `<a href="${p.page('index.html')}#services">${t('nav.services')}</a>`,
-    `<a href="${p.page('index.html')}#cabinet">${t('nav.products')}</a>`,
+    `<a href="${p.page('index.html')}#packages">${t('nav.packages')}</a>`,
+    `<a href="${p.page('index.html')}#app">${t('nav.app')}</a>`,
     `<a href="${p.page('index.html')}#contact">${t('nav.contact')}</a>`,
   ]
   const account = [`<a href="${APP}/">${t('login.label')}</a>`, `<a href="${APP}/register">${t('register.label')}</a>`]
@@ -279,79 +315,366 @@ ${footerSection('contact', t('footer.contact.label'), contact, true)}
       </footer>`
 }
 
-// --- the contact section (its own component in the redesign) ----------------
+// --- the request form (components/landing/BuildingRequestForm.tsx) -----------
+// The markup of the app's Input / InputSelect / ErrorBox; assets/js/site.js
+// checks the fields the same way and sends the request.
 
-const renderContactSection = (t) => `        <section id="contact" class="home-section home-contact" aria-labelledby="contact-title">
+const field = ({ id, type, label, placeholder = '', maxLength = '', inputMode = '', autoComplete = '', name }) => {
+  const attrs = [
+    `id="${id}"`,
+    `type="${type}"`,
+    `class="text-input"`,
+    `name="${name}"`,
+    placeholder ? `placeholder="${placeholder}"` : '',
+    maxLength ? `maxlength="${maxLength}"` : '',
+    inputMode ? `inputmode="${inputMode}"` : '',
+    autoComplete ? `autocomplete="${autoComplete}"` : '',
+  ]
+    .filter(Boolean)
+    .join(' ')
+  return `                <div>
+                  <div class="${type}">
+                    <label for="${id}">${label}</label>
+                    <input ${attrs}>
+                  </div>
+                  <div id="${id}-error" class="error-box not-visible" style="margin-top: -10px"><p></p></div>
+                </div>`
+}
+
+const select = ({ id, label, name, options, value }) => `                <div class="request-field">
+                  <label for="${id}">${label}</label>
+                  <div class="select-wrapper">
+                    <select id="${id}" name="${name}"${value === '' ? ' class="placeholder-active"' : ''}>
+${options
+  .map(
+    (op) =>
+      `                      <option value="${op.value}"${op.placeholder ? ' disabled' : ''}${op.value === value ? ' selected' : ''}>${op.text}</option>`,
+  )
+  .join('\n')}
+                    </select>
+                  </div>
+                  <div id="${id}-error" class="error-box not-visible"><p></p></div>
+                </div>`
+
+const renderRequestForm = (lng, t, p) => {
+  const id = 'request'
+  const roles = [
+    { value: '', text: t('home.request.rolePlaceholder'), placeholder: true },
+    { value: 'resident', text: t('home.request.roles.resident') },
+    { value: 'chair', text: t('home.request.roles.chair') },
+    { value: 'other', text: t('home.request.roles.other') },
+  ]
+  const packages = [
+    { value: 'unsure', text: t('home.request.packages.unsure') },
+    ...PACKAGES.map((pkg) => ({ value: pkg.key, text: t(`home.packages.${pkg.key}.name`) })),
+  ]
+  const data = [
+    ['endpoint', config.requestEndpoint || ''],
+    ['email', CONTACT.email],
+    ['lang', lng],
+    ['phone-length', PHONE_LENGTH],
+    ['msg-required', t('home.request.errors.required')],
+    ['msg-phone', t('home.request.errors.phone')],
+    ['msg-flats', t('home.request.errors.flats')],
+    ['msg-failed', t('home.request.errors.failed')],
+    ['subject', t('home.request.title')],
+  ]
+    .map(([k, v]) => ` data-${k}="${v}"`)
+    .join('')
+
+  return `            <div class="request-slot" data-request>
+              <form id="${id}" class="request-card request-form" novalidate aria-labelledby="${id}-title"${data}>
+                <div class="request-head">
+                  <span class="home-icon home-icon-sm">${icon('send', 20)}</span>
+                  <div>
+                    <h3 id="${id}-title">${t('home.request.title')}</h3>
+                    <p>${t('home.request.lead')}</p>
+                  </div>
+                </div>
+                <div class="error-box not-visible" data-form-error><p></p></div>
+                <div class="request-pair">
+${field({ id: `${id}-name`, name: 'name', type: 'text', label: t('home.request.name'), autoComplete: 'name' })}
+${field({
+  id: `${id}-phone`,
+  name: 'phone',
+  type: 'tel',
+  label: t('home.request.phone'),
+  placeholder: '5XX XX XX XX',
+  maxLength: PHONE_LENGTH,
+  inputMode: 'tel',
+  autoComplete: 'tel-national',
+})}
+                </div>
+${field({
+  id: `${id}-address`,
+  name: 'address',
+  type: 'text',
+  label: t('home.request.address'),
+  placeholder: t('home.request.addressPlaceholder'),
+  autoComplete: 'street-address',
+})}
+                <div class="request-pair">
+${select({ id: `${id}-role`, name: 'role', label: t('home.request.role'), options: roles, value: '' })}
+${field({ id: `${id}-flats`, name: 'flats', type: 'text', label: t('home.request.flats'), maxLength: 4, inputMode: 'numeric' })}
+                </div>
+${select({ id: `${id}-package`, name: 'package', label: t('home.request.package'), options: packages, value: 'unsure' })}
+                <div class="request-field">
+                  <label for="${id}-comment">${t('home.request.comment')}</label>
+                  <textarea id="${id}-comment" name="comment" rows="3"></textarea>
+                </div>
+                <button type="submit" class="request-submit" data-label-sending="${t('home.request.sending')}"><span data-submit-label>${t('home.request.submit')}</span>${icon('arrow-right', 18)}</button>
+                <p class="request-consent">${t('home.request.consent')} <a href="${p.page('privacy-policy.html')}">${t('tos.privacy.policy.label')}</a></p>
+              </form>
+              <div class="request-card request-done" role="status" tabindex="-1" hidden data-request-done>
+                <span class="request-done-icon">${icon('check', 30)}</span>
+                <h3>${t('home.request.success.title')}</h3>
+                <p data-template="${t('home.request.success.text', { phone: '{{phone}}' })}"></p>
+                <ol class="request-next">
+                  <li class="is-done">${t('home.how.process.request.title')}</li>
+                  <li>${t('home.how.process.contact.title')}</li>
+                  <li>${t('home.how.process.study.title')}</li>
+                </ol>
+                <button type="button" class="button-white home-cta-secondary" data-request-again>${t('home.request.again')}</button>
+              </div>
+            </div>`
+}
+
+// --- the contact section (components/landing/ContactSection.tsx) ------------
+// On the main page it shows the request form beside the contacts; the app
+// advert it can end with (showApp) is off there.
+
+const renderContactSection = (lng, t, p) => `        <section id="contact" class="home-section home-contact" aria-labelledby="contact-title">
           <div class="home-container">
             <header class="home-section-head">
-              <p class="home-eyebrow">${t('nav.contact')}</p>
               <h2 id="contact-title">${t('home.contact.title')}</h2>
               <p class="home-section-lead">${t('home.contact.lead')}</p>
             </header>
-            <ul class="home-contact-grid">
-              <li><a class="home-contact-card" href="mailto:${CONTACT.email}">
-                <span class="home-icon home-icon-sm">${icon('mail', 20)}</span>
-                <span class="home-contact-label">${t('home.contact.email')}</span>
-                <span class="home-contact-value">${CONTACT.email}</span>
-              </a></li>
-              <li><a class="home-contact-card" href="${CONTACT.phoneHref}">
-                <span class="home-icon home-icon-sm">${icon('phone', 20)}</span>
-                <span class="home-contact-label">${t('home.contact.phone')}</span>
-                <span class="home-contact-value">${CONTACT.phoneDisplay}</span>
-              </a></li>
-              <li><a class="home-contact-card" href="${CONTACT.mapUrl}" target="_blank" rel="noopener noreferrer">
-                <span class="home-icon home-icon-sm">${icon('pin', 20)}</span>
-                <span class="home-contact-label">${t('home.contact.office')}</span>
-                <span class="home-contact-value">${t('address')}</span>
-                <span class="home-contact-more">${t('home.contact.map')}${icon('external', 14)}<span class="home-sr-only"> ${t('home.contact.newTab')}</span></span>
-              </a></li>
-            </ul>
-            <div class="home-final-cta">
-              <div>
-                <h2>${t('home.final.title')}</h2>
-                <p>${t('home.final.lead')}</p>
-              </div>
-              <a class="as-button home-cta-primary" href="${APP}/register">${t('home.hero.register')}${icon('arrow-right', 18)}</a>
+            <div class="home-contact-layout">
+${renderRequestForm(lng, t, p)}
+              <ul class="home-contact-grid home-contact-stack">
+                <li><a class="home-contact-card" href="mailto:${CONTACT.email}">
+                  <span class="home-icon home-icon-sm">${icon('mail', 20)}</span>
+                  <span class="home-contact-label">${t('home.contact.email')}</span>
+                  <span class="home-contact-value">${CONTACT.email}</span>
+                </a></li>
+                <li><a class="home-contact-card" href="${CONTACT.phoneHref}">
+                  <span class="home-icon home-icon-sm">${icon('phone', 20)}</span>
+                  <span class="home-contact-label">${t('home.contact.phone')}</span>
+                  <span class="home-contact-value">${CONTACT.phoneDisplay}</span>
+                </a></li>
+                <li><a class="home-contact-card" href="${CONTACT.mapUrl}" target="_blank" rel="noopener noreferrer">
+                  <span class="home-icon home-icon-sm">${icon('pin', 20)}</span>
+                  <span class="home-contact-label">${t('home.contact.office')}</span>
+                  <span class="home-contact-value">${t('address')}</span>
+                  <span class="home-contact-more">${t('home.contact.map')}${icon('external', 14)}<span class="home-sr-only"> ${t('home.contact.newTab')}</span></span>
+                </a></li>
+              </ul>
             </div>
           </div>
         </section>`
 
-// --- the main page ----------------------------------------------------------
+// --- the app advert (components/landing/AppShowcase.tsx) --------------------
+// All four phone screens are in the page; site.js shows one at a time and
+// moves on every few seconds, pausing while the pointer or focus is on it.
 
-const renderMain = (t) => {
+const renderStores = (t, className) => {
+  const newTab = t('home.contact.newTab')
+  const stores = [
+    { key: 'appStore', href: APPS.appStore, lead: t('home.app.appStoreLead'), name: 'App Store' },
+    { key: 'googlePlay', href: APPS.googlePlay, lead: t('home.app.googlePlayLead'), name: 'Google Play' },
+  ]
+  return `              <ul class="home-stores ${className}">
+${stores
+  .map(
+    (store) => `                <li><a class="home-store" href="${store.href}" target="_blank" rel="noopener noreferrer">
+                  ${icon('download', 22)}
+                  <span class="home-store-text"><small>${store.lead}</small><strong>${store.name}</strong></span>
+                  <span class="home-sr-only"> ${newTab}</span>
+                </a></li>`,
+  )
+  .join('\n')}
+              </ul>`
+}
+
+const renderScreen = (t, key) => {
+  switch (key) {
+    case 'home':
+      return `<div class="asv-head"><strong>${t('home.cabinet.mock.budgetTitle')}</strong><span>${YEAR}</span></div>
+                      <div class="asv-card asv-bars">${SHOWCASE_BARS.map(
+                        (h, i) =>
+                          `<span style="height: ${h}%; animation-delay: ${i * 60}ms"${i === SHOWCASE_BARS.length - 1 ? ' class="is-peak"' : ''}></span>`,
+                      ).join('')}</div>
+                      <div class="asv-card asv-row"><span class="asv-tag is-success">${t('home.cabinet.mock.paid')}</span><strong>${t('home.cabinet.mock.paymentTitle')}</strong></div>
+                      <div class="asv-card asv-row asv-notice"><span class="asv-notice-icon">${icon('elevator', 16)}</span><span class="asv-notice-text"><small>${t('home.app.screen.notice')}</small><strong>${t('home.app.screen.msg1')}</strong></span></div>
+                      <div class="asv-pill">${icon('wallet', 16)}${t('home.app.screen.topUp')}</div>`
+    case 'code':
+      return `<div class="asv-head"><strong>${t('home.app.screen.code')}</strong></div>
+                      <div class="asv-code">${Array.from({ length: 8 }, (_, i) => `<span style="animation-delay: ${i * 90}ms">•</span>`).join('')}</div>
+                      <p class="asv-note">${t('home.app.screen.valid')}</p>
+                      <div class="asv-card asv-row asv-locked">${icon('qr', 18)}<strong>${t('home.app.screen.qr')}</strong><span class="asv-tag">${t('home.app.premium')}</span></div>`
+    case 'building':
+      return `<div class="asv-head"><strong>${t('home.app.screen.building')}</strong></div>
+                      <div class="asv-card"><span class="asv-tag">${t('home.cabinet.mock.pollTag')}</span><strong class="asv-title">${t('home.cabinet.mock.pollTitle')}</strong><span class="asv-progress"><span></span></span><small>${t('home.cabinet.mock.pollProgress')}</small></div>
+                      <div class="asv-card asv-row"><span class="asv-avatars"><span></span><span></span><span></span><span></span></span><strong>${t('home.cabinet.mock.neighbours')}</strong></div>`
+    case 'chats':
+      return `<div class="asv-head"><strong>${t('home.app.screen.chats')}</strong></div>
+                      <div class="asv-chat">
+                        <p class="asv-bubble is-other"><small>${t('home.app.screen.manager')}</small>${t('home.app.screen.msg1')}</p>
+                        <p class="asv-bubble is-own">${t('home.app.screen.msg2')}</p>
+                        <p class="asv-bubble is-other is-typing"><span></span><span></span><span></span></p>
+                      </div>`
+    default:
+      throw new Error(`unknown screen ${key}`)
+  }
+}
+
+const renderAppShowcase = (t) => `        <section id="app" class="app-show" aria-labelledby="app-show-title">
+          <div class="home-container app-show-grid">
+            <div class="app-show-copy">
+              <p class="app-show-eyebrow"><span class="app-show-pulse" aria-hidden="true"></span>${t('home.app.eyebrow')}</p>
+              <h2 id="app-show-title">${t('home.app.title')}</h2>
+              <p class="app-show-lead">${t('home.app.lead2')}</p>
+${renderStores(t, 'app-show-stores')}
+              <div class="app-show-premium">
+                <span class="app-show-premium-icon">${icon('star', 20)}</span>
+                <div class="app-show-premium-text">
+                  <p class="app-show-premium-title">${t('home.app.premium')}</p>
+                  <p>${t('home.app.premiumLine')}</p>
+                </div>
+                <div class="app-show-premium-actions">
+                  <button type="button" class="app-show-subscribe" data-premium-open>${t('home.app.subscribe')}</button>
+                  <button type="button" class="app-show-compare" data-premium-open>${t('home.app.compare')}</button>
+                </div>
+              </div>
+            </div>
+            <div class="app-show-stage is-playing" data-showcase>
+              <div class="app-show-phone" aria-hidden="true">
+                <div class="app-show-screen" data-theme="light">
+${SCREENS.map(
+  (s, i) => `                  <div class="app-show-view app-show-view-${s.key}" data-screen="${s.key}"${i === 0 ? '' : ' hidden'}>
+                      ${renderScreen(t, s.key)}
+                  </div>`,
+).join('\n')}
+                  <div class="asv-tabs">${SCREENS.map((s, i) => `<span${i === 0 ? ' class="is-active"' : ''}>${icon(s.icon, 18)}</span>`).join('')}</div>
+                </div>
+              </div>
+              <div class="app-show-switch" role="group" aria-label="${t('home.app.screensLabel')}">
+${SCREENS.map(
+  (s, i) =>
+    `                <button type="button" aria-pressed="${i === 0}"${i === 0 ? ' class="is-active"' : ''} data-screen-button="${i}"><span class="app-show-switch-bar" aria-hidden="true"><span></span></span>${t(`home.app.tabs.${s.key}`)}</button>`,
+).join('\n')}
+              </div>
+            </div>
+          </div>
+        </section>`
+
+// --- the premium sheet (components/landing/PremiumModal.tsx) ----------------
+// Nobody is logged in on the static site, so its button goes to the app's
+// login, as the app's own sheet does for a logged-out visitor.
+
+const renderPremiumModal = (t) => `      <div class="modal-layout-overlay modal-layout-center" data-premium-modal>
+        <div class="modal-sheet-container" role="dialog" aria-modal="true" aria-labelledby="premium-title">
+          <div class="modal-sheet-header">
+            <h2 id="premium-title">${t('home.premium.title')}</h2>
+            <button type="button" class="modal-close-x" aria-label="${t('home.premium.later')}" data-premium-close>×</button>
+          </div>
+          <div class="modal-scrollable-body">
+            <div class="premium-hero">
+              <span class="premium-hero-icon">${icon('star', 26)}</span>
+              <div>
+                <p class="premium-price">${PREMIUM_APP_PRICE} <span>${t('home.app.per')}</span></p>
+                <p class="premium-lead">${t('home.premium.lead')}</p>
+              </div>
+            </div>
+            <ul class="premium-features">
+${PREMIUM_FEATURES.map(
+  (f) =>
+    `              <li><span class="premium-feature-icon">${icon(f.icon, 18)}</span>${t(`home.premium.features.${f.key}`)}</li>`,
+).join('\n')}
+            </ul>
+            <p class="premium-free">${icon('check', 18)}${t('home.premium.free')}</p>
+          </div>
+          <div class="modal-sheet-footer">
+            <div class="premium-footer">
+              <p class="premium-login-note">${t('home.premium.loginNote')}</p>
+              <div class="premium-actions">
+                <button type="button" class="button-white premium-later" data-premium-close>${t('home.premium.later')}</button>
+                <a class="as-button premium-subscribe" href="${APP}/" data-premium-primary>${t('home.premium.loginToSubscribe')}</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>`
+
+// --- the main page (pages/MainPage.tsx) --------------------------------------
+
+const renderMain = (lng, t, p) => {
   const points = HERO_POINTS.map(
     (key) => `              <li><span class="home-check">${icon('check', 14)}</span>${t(`home.hero.points.${key}`)}</li>`,
   ).join('\n')
 
-  const services = SERVICES.map(
-    (service) => `              <li class="home-service-card">
-                <span class="home-icon">${icon(service.icon)}</span>
-                <h3>${t(`home.services.items.${service.key}.title`)}</h3>
-                <p>${t(`home.services.items.${service.key}.text`)}</p>
-              </li>`,
-  ).join('\n')
-
-  const features = CABINET_FEATURES.map(
-    (feature) => `                <li>
-                  <span class="home-icon home-icon-sm">${icon(feature.icon, 20)}</span>
-                  <div>
-                    <h3>${t(`home.cabinet.features.${feature.key}.title`)}</h3>
-                    <p>${t(`home.cabinet.features.${feature.key}.text`)}</p>
-                  </div>
-                </li>`,
-  ).join('\n')
-
-  const steps = STEPS.map(
-    (step, index) => `              <li class="home-step">
-                <div class="home-step-top">
-                  <span class="home-step-number">${index + 1}</span>
-                  <span class="home-step-line" aria-hidden="true"></span>
+  const process = PROCESS.map((step, index) => {
+    const extra =
+      step.key === 'agreement'
+        ? `
+                  <span class="how-code" aria-hidden="true">${icon('hash', 16)}<span>${t('home.how.codeSample')}</span><span class="how-code-dots">• • • • • •</span></span>`
+        : step.key === 'join'
+          ? `
+                  <ol class="how-register" aria-label="${t('home.how.registerSteps')}">
+${REGISTER_STEPS.map((key, i) => `                    <li><span>${i + 1}</span>${t(`home.how.register.${key}`)}</li>`).join('\n')}
+                  </ol>`
+          : ''
+    return `              <li class="how-step${step.key === 'agreement' ? ' is-key' : ''}">
+                <span class="how-step-marker" aria-hidden="true"><span class="how-step-number">${String(index + 1).padStart(2, '0')}</span></span>
+                <div class="how-step-card">
+                  <span class="home-icon home-icon-sm">${icon(step.icon, 20)}</span>
+                  <h3>${t(`home.how.process.${step.key}.title`)}</h3>
+                  <p>${t(`home.how.process.${step.key}.text`)}</p>${extra}
                 </div>
-                <span class="home-icon home-icon-sm">${icon(step.icon, 20)}</span>
-                <h3>${t(`home.how.steps.${step.key}.title`)}</h3>
-                <p>${t(`home.how.steps.${step.key}.text`)}</p>
+              </li>`
+  }).join('\n')
+
+  const services = SERVICE_LIST.map(
+    (service) => `              <li class="services-card">
+                <span class="home-icon home-icon-sm">${icon(service.icon, 20)}</span>
+                <div class="services-card-body">
+                  <h3>${t(`home.services.list.${service.key}.title`)}</h3>
+                  <p>${t(`home.services.list.${service.key}.text`)}</p>${
+                    service.warranty ? `\n                  <span class="services-tag">${t('home.services.warranty')}</span>` : ''
+                  }
+                </div>
               </li>`,
   ).join('\n')
+
+  const oneOff = ONE_OFF_WORKS.map(
+    (key) => `                <li>${icon('check', 16)}${t(`home.services.oneOff.${key}`)}</li>`,
+  ).join('\n')
+
+  const packages = PACKAGES.map((pkg) => {
+    const price = pkg.price
+      ? `<strong>${pkg.price}</strong><span>${t('home.packages.per')}</span>`
+      : `<strong class="packages-price-text">${t('home.packages.individual')}</strong><span>${t('home.packages.luxury.per')}</span>`
+    const fee = pkg.fee
+      ? `\n                <p class="packages-fee">${t('home.packages.fee')} <strong>${pkg.fee}</strong></p>`
+      : ''
+    const features = pkg.features
+      .map((f) =>
+        f === 'plus'
+          ? `                  <li class="is-plus">${t(`home.packages.${pkg.key}.features.${f}`)}</li>`
+          : `                  <li>${icon('check', 18)}${t(`home.packages.${pkg.key}.features.${f}`)}</li>`,
+      )
+      .join('\n')
+    const cta = pkg.featured ? 'as-button home-cta-primary packages-cta' : 'as-button button-white home-cta-secondary packages-cta'
+    return `              <article class="packages-card packages-${pkg.key}" aria-labelledby="pkg-${pkg.key}">
+                <h3 id="pkg-${pkg.key}">${t(`home.packages.${pkg.key}.name`)}</h3>
+                <p class="packages-tagline">${t(`home.packages.${pkg.key}.tagline`)}</p>
+                <div class="packages-price">${price}</div>${fee}
+                <ul>
+${features}
+                </ul>
+                <a class="${cta}" href="#request" data-go-request>${t('home.packages.cta')}</a>
+              </article>`
+  }).join('\n')
 
   const solutions = SOLUTIONS.map(
     (key) => `              <li>
@@ -361,25 +684,6 @@ const renderMain = (t) => {
               </li>`,
   ).join('\n')
 
-  const bars = BUDGET_BARS.map(
-    (height, i) => `<span style="height: ${height}%"${i === 10 ? ' class="is-peak"' : ''}></span>`,
-  ).join('')
-
-  const mockSide = [
-    ['chart', 'budget', true],
-    ['receipt', 'payments', false],
-    ['ballot', 'polls', false],
-    ['chat', 'chat', false],
-    ['users', 'neighbours', false],
-  ]
-    .map(
-      ([iconName, key, active]) =>
-        `                  <span${active ? ' class="is-active"' : ''}>${icon(iconName, 16)}${t(
-          `home.cabinet.mock.${key}`,
-        )}</span>`,
-    )
-    .join('\n')
-
   return `      <main id="main-content" class="home">
         <section class="home-hero" aria-labelledby="home-hero-title">
           <div class="home-container home-hero-grid">
@@ -388,10 +692,13 @@ const renderMain = (t) => {
               <h1 id="home-hero-title" class="home-hero-title">${t('home.hero.title')}</h1>
               <p class="home-hero-lead">${t('home.hero.lead')}</p>
               <div class="home-hero-actions">
-                <a class="as-button home-cta-primary" href="${APP}/register">${t('home.hero.register')}${icon('arrow-right', 18)}</a>
+                <a class="as-button home-cta-primary" href="#request" data-go-request>${t('home.hero.request')}${icon('arrow-right', 18)}</a>
                 <a class="as-button button-white home-cta-secondary" href="#how-it-works">${t('home.hero.how')}</a>
               </div>
-              <p class="home-hero-login">${t('home.hero.registered')} <a class="home-text-link" href="${APP}/">${t('home.hero.login')}</a></p>
+              <div class="home-hero-links">
+                <p>${t('home.hero.hasCode')} <a class="home-text-link" href="${APP}/register">${t('home.hero.register')}</a></p>
+                <p>${t('home.hero.registered')} <a class="home-text-link" href="${APP}/">${t('home.hero.login')}</a></p>
+              </div>
             </div>
             <div class="home-hero-art">
               ${renderSkyline('home-hero-skyline', 'EndDeal')}
@@ -404,77 +711,72 @@ ${points}
           </div>
         </section>
 
-        <section id="services" class="home-section" aria-labelledby="services-title">
-          <div class="home-container">
-            <header class="home-section-head">
-              <p class="home-eyebrow">${t('home.services.eyebrow')}</p>
-              <h2 id="services-title">${t('home.services.title')}</h2>
-              <p class="home-section-lead">${t('home.services.lead')}</p>
-            </header>
-            <ul class="home-service-grid">
-${services}
-            </ul>
-          </div>
-        </section>
+${renderAppShowcase(t)}
 
-        <section id="cabinet" class="home-section home-section-muted" aria-labelledby="cabinet-title">
-          <div class="home-container home-cabinet-grid">
-            <div>
-              <header class="home-section-head home-section-head-start">
-                <p class="home-eyebrow">${t('home.cabinet.eyebrow')}</p>
-                <h2 id="cabinet-title">${t('home.cabinet.title')}</h2>
-                <p class="home-section-lead">${t('home.cabinet.lead')}</p>
-              </header>
-              <ul class="home-feature-list">
-${features}
-              </ul>
-            </div>
-            <div class="home-mock" aria-hidden="true">
-              <div class="home-mock-bar"><span></span><span></span><span></span></div>
-              <div class="home-mock-body">
-                <div class="home-mock-side">
-${mockSide}
-                </div>
-                <div class="home-mock-main">
-                  <div class="home-mock-card">
-                    <div class="home-mock-card-head">
-                      <strong>${t('home.cabinet.mock.budgetTitle')}</strong>
-                      <span>${YEAR}</span>
-                    </div>
-                    <div class="home-mock-bars">${bars}</div>
-                  </div>
-                  <div class="home-mock-row">
-                    <div class="home-mock-card">
-                      <span class="home-mock-tag">${t('home.cabinet.mock.pollTag')}</span>
-                      <strong class="home-mock-title">${t('home.cabinet.mock.pollTitle')}</strong>
-                      <div class="home-mock-progress"><span style="width: 66%"></span></div>
-                      <small>${t('home.cabinet.mock.pollProgress')}</small>
-                    </div>
-                    <div class="home-mock-card">
-                      <span class="home-mock-tag is-success">${t('home.cabinet.mock.paid')}</span>
-                      <strong class="home-mock-title">${t('home.cabinet.mock.paymentTitle')}</strong>
-                      <div class="home-mock-lines"><span></span><span></span></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section id="how-it-works" class="home-section" aria-labelledby="how-title">
+        <section id="how-it-works" class="home-section how" aria-labelledby="how-title">
           <div class="home-container">
             <header class="home-section-head">
               <p class="home-eyebrow">${t('home.how.eyebrow')}</p>
               <h2 id="how-title">${t('home.how.title')}</h2>
               <p class="home-section-lead">${t('home.how.lead')}</p>
             </header>
-            <ol class="home-steps">
-${steps}
+            <ol class="how-process">
+${process}
             </ol>
-            <div class="home-steps-cta">
-              <a class="as-button home-cta-primary" href="${APP}/register">${t('home.how.start')}${icon('arrow-right', 18)}</a>
+            <div class="how-paths">
+              <div class="how-path">
+                <span class="home-icon">${icon('send')}</span>
+                <div>
+                  <h3>${t('home.how.pathNew.title')}</h3>
+                  <p>${t('home.how.pathNew.text')}</p>
+                </div>
+                <a class="as-button home-cta-primary" href="#request" data-go-request>${t('home.hero.request')}${icon('arrow-right', 18)}</a>
+              </div>
+              <div class="how-path how-path-alt">
+                <span class="home-icon">${icon('key')}</span>
+                <div>
+                  <h3>${t('home.how.pathCode.title')}</h3>
+                  <p>${t('home.how.pathCode.text')}</p>
+                </div>
+                <a class="as-button button-white home-cta-secondary" href="${APP}/register">${t('home.how.start')}</a>
+              </div>
             </div>
+          </div>
+        </section>
+
+        <section id="services" class="home-section home-section-muted services" aria-labelledby="services-title">
+          <div class="home-container">
+            <header class="home-section-head home-section-head-start services-head">
+              <div>
+                <p class="home-eyebrow">${t('home.services.eyebrow')}</p>
+                <h2 id="services-title">${t('home.services.title')}</h2>
+                <p class="home-section-lead">${t('home.services.lead')}</p>
+              </div>
+              <p class="services-legend"><span class="services-tag">${t('home.services.warranty')}</span>${t('home.services.warrantyNote')}</p>
+            </header>
+            <ul class="services-grid">
+${services}
+            </ul>
+            <div class="services-oneoff">
+              <h3>${t('home.services.oneOffTitle')}</h3>
+              <ul>
+${oneOff}
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section id="packages" class="home-section packages" aria-labelledby="packages-title">
+          <div class="home-container">
+            <header class="home-section-head">
+              <p class="home-eyebrow">${t('home.packages.eyebrow')}</p>
+              <h2 id="packages-title">${t('home.packages.title')}</h2>
+              <p class="home-section-lead">${t('home.packages.lead')}</p>
+            </header>
+            <div class="packages-grid">
+${packages}
+            </div>
+            <p class="packages-note">${t('home.packages.note')}</p>
           </div>
         </section>
 
@@ -491,7 +793,7 @@ ${solutions}
           </div>
         </section>
 
-${renderContactSection(t)}
+${renderContactSection(lng, t, p)}
       </main>`
 }
 
@@ -696,7 +998,9 @@ for (const lng of LANGS) {
 
     if (page.id === 'main') {
       bodyClass = 'main-page'
-      body = [renderNav(lng, t, p, page), renderMain(t), renderFooter(lng, t, p)].join('\n\n')
+      body = [renderNav(lng, t, p, page), renderMain(lng, t, p), renderFooter(lng, t, p), renderPremiumModal(t)].join(
+        '\n\n',
+      )
       title = `${t('home.meta.title')} · EndDeal`
       description = t('home.hero.lead')
     } else {

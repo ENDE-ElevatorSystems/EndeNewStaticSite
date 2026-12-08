@@ -5,11 +5,20 @@
   "contactPhoneDisplay": "032 200 11 11",
   "contactPhoneHref": "tel:+995322001111",
   "contactMapUrl": "https://maps.app.goo.gl/MdGGYcoNe3Sxda3s6",
-  "languages": ["ka", "en", "ru"],
+  "languages": [
+    "ka",
+    "en",
+    "ru"
+  ],
   "defaultLanguage": "ka",
+  "appStoreUrl": "https://www.apple.com/app-store/",
+  "googlePlayUrl": "https://play.google.com/store/apps",
+  "requestEndpoint": "",
   "_notes": {
     "siteUrl": "Where the site will live, e.g. https://user.github.io/repo. Leave empty and the build skips canonical/hreflang/sitemap.",
     "appUrl": "Where the real Endeal app runs. Login / Register / Cabinet actions point there.",
-    "contactEmail": "Public contact address shown on the pages. Empty: the build takes the one the privacy policy names (or set ENDEAL_CONTACT_EMAIL)."
+    "contactEmail": "Public contact address shown on the pages. Empty: the build takes the one the privacy policy names (or set ENDEAL_CONTACT_EMAIL).",
+    "appStoreUrl": "The App Store and Google Play links on the main page (googlePlayUrl too). Placeholders, the stores home pages, until the app is published, as in the app src/constants/apps.ts.",
+    "requestEndpoint": "Where the building request form POSTs its JSON. Empty: the form opens an email to the contact address with the request filled in instead."
   }
 }

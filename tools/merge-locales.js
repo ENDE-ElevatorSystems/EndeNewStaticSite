@@ -21,7 +21,6 @@ const KEYS = [
   'nav.logo',
   'nav.home',
   'nav.services',
-  'nav.products',
   'nav.about.us',
   'nav.contact',
   'nav.cabinet',
@@ -49,9 +48,6 @@ const KEYS = [
   'home.services.eyebrow',
   'home.services.title',
   'home.services.lead',
-  'home.cabinet.eyebrow',
-  'home.cabinet.title',
-  'home.cabinet.lead',
   'home.cabinet.mock.budget',
   'home.cabinet.mock.payments',
   'home.cabinet.mock.polls',
@@ -77,8 +73,6 @@ const KEYS = [
   'home.contact.office',
   'home.contact.map',
   'home.contact.newTab',
-  'home.final.title',
-  'home.final.lead',
   'about-us-title',
   'about.services',
   'about.next.title',
@@ -99,9 +93,6 @@ const KEYS = [
 
 // Grouped keys, expanded below: prefix -> [ids] x [leaf...]
 const GROUPS = [
-  ['home.services.items', ['maintenance', 'security', 'digital', 'communication', 'transparency', 'decisions'], ['title', 'text']],
-  ['home.cabinet.features', ['payments', 'polls', 'chat', 'cards'], ['title', 'text']],
-  ['home.how.steps', ['building', 'account', 'apartments', 'confirm'], ['title', 'text']],
   ['home.why.items', ['decisions', 'expenses', 'chairpersons', 'signatures', 'communication', 'maintenance'], ['problem', 'solution']],
 ]
 for (const [prefix, ids, leaves] of GROUPS) {
@@ -109,6 +100,15 @@ for (const [prefix, ids, leaves] of GROUPS) {
 }
 
 const isPlainObject = (v) => v !== null && typeof v === 'object' && !Array.isArray(v)
+
+// Every main-page, nav and footer string the redesign adds (round 8 onwards:
+// app showcase, how it works, services, packages, request form, premium sheet).
+const flatKeys = (tree, prefix = '') =>
+  Object.entries(tree).flatMap(([k, v]) => (isPlainObject(v) ? flatKeys(v, `${prefix}${k}.`) : [`${prefix}${k}`]))
+const ADDED = flatKeys(JSON.parse(fs.readFileSync(path.join(tools, '_additions-en.json'), 'utf8'))).filter((k) =>
+  /^(home|nav|footer)\./.test(k),
+)
+for (const key of ADDED) if (!KEYS.includes(key)) KEYS.push(key)
 
 const deepMerge = (base, extra) => {
   const out = { ...base }

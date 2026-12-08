@@ -45,7 +45,8 @@
           <div class="nav-center">
           <a href="index.html" aria-current="page">მთავარი</a>
           <a href="index.html#services">სერვისები</a>
-          <a href="index.html#cabinet">პროდუქტები</a>
+          <a href="index.html#packages">პაკეტები</a>
+          <a href="index.html#app">აპლიკაცია</a>
           <a href="about-us.html">ჩვენ შესახებ</a>
           <a href="index.html#contact">კონტაქტი</a>
           </div>
@@ -78,7 +79,8 @@
                 <ul class="dropdown-menu dropdown-menu-right" style="top: 110%; left: auto; right: 0" data-dropdown-menu hidden>
                 <li><a href="index.html">მთავარი</a></li>
                 <li><a href="index.html#services">სერვისები</a></li>
-                <li><a href="index.html#cabinet">პროდუქტები</a></li>
+                <li><a href="index.html#packages">პაკეტები</a></li>
+                <li><a href="index.html#app">აპლიკაცია</a></li>
                 <li><a href="about-us.html">ჩვენ შესახებ</a></li>
                 <li><a href="index.html#contact">კონტაქტი</a></li>
                 <li><a href="https://endeal.ge/register">რეგისტრაცია</a></li>
@@ -98,10 +100,13 @@
               <h1 id="home-hero-title" class="home-hero-title">თქვენი კორპუსის მართვის ახალი სტანდარტი</h1>
               <p class="home-hero-lead">EndDeal აერთიანებს მრავალბინიანი კორპუსის ტექნიკურ მომსახურებას, უსაფრთხოებას, გადახდებსა და მობინადრეებთან კომუნიკაციას ერთ სივრცეში — პროფესიონალურად, გამჭვირვალედ და ონლაინ.</p>
               <div class="home-hero-actions">
-                <a class="as-button home-cta-primary" href="https://endeal.ge/register">დაარეგისტრირეთ ბინა<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+                <a class="as-button home-cta-primary" href="#request" data-go-request>განაცხადის გაგზავნა<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
                 <a class="as-button button-white home-cta-secondary" href="#how-it-works">როგორ მუშაობს</a>
               </div>
-              <p class="home-hero-login">უკვე დარეგისტრირებული ხართ? <a class="home-text-link" href="https://endeal.ge/">შედით კაბინეტში</a></p>
+              <div class="home-hero-links">
+                <p>თქვენს კორპუსს უკვე აქვს კოდი? <a class="home-text-link" href="https://endeal.ge/register">დაარეგისტრირეთ ბინა</a></p>
+                <p>უკვე დარეგისტრირებული ხართ? <a class="home-text-link" href="https://endeal.ge/">შედით კაბინეტში</a></p>
+              </div>
             </div>
             <div class="home-hero-art">
               <svg class="home-hero-skyline" viewBox="0 0 4167 2084" xmlns="http://www.w3.org/2000/svg" focusable="false" role="img" aria-label="EndDeal">
@@ -149,172 +154,321 @@
           </div>
         </section>
 
-        <section id="services" class="home-section" aria-labelledby="services-title">
-          <div class="home-container">
-            <header class="home-section-head">
-              <p class="home-eyebrow">სერვისები</p>
-              <h2 id="services-title">ყველაფერი, რაც თქვენს კორპუსს სჭირდება — ერთი კომპანიისგან</h2>
-              <p class="home-section-lead">ჩვენი მიდგომა სცდება კორპუსის ტრადიციულ მართვას: ყოველდღიური ფუნქციონირება, ტექნიკური მომსახურება, უსაფრთხოება, ციფრული მართვა და მობინადრეებთან კომუნიკაცია ერთიან სისტემად მუშაობს.</p>
-            </header>
-            <ul class="home-service-grid">
-              <li class="home-service-card">
-                <span class="home-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 6.5a4 4 0 0 0 5.2 5.2l-8.9 8.9a2.1 2.1 0 0 1-3-3l8.9-8.9a4 4 0 0 1-2.2-2.2Zm0 0L17 4l3 3-2.5 2.5" /></svg></span>
-                <h3>ტექნიკური მომსახურება</h3>
-                <p>ლიფტებსა და შენობის სისტემებს ემსახურება იგივე გუნდი, რომელიც მათ ამონტაჟებს, ხოლო პრევენციული შემოწმებები გაუმართაობას დროულად ავლენს.</p>
-              </li>
-              <li class="home-service-card">
-                <span class="home-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.2 7.5 9.5 4.4-1.3 7.5-4.9 7.5-9.5V6L12 3Z" /><path d="m8.8 12.2 2.3 2.3 4.3-4.6" /></svg></span>
-                <h3>უსაფრთხოების სისტემები</h3>
-                <p>დომოფონები, დაშვების ბარათები და სადარბაზოს უსაფრთხოება ერთ ხელში — ათეული კონტრაქტორის ნაცვლად.</p>
-              </li>
-              <li class="home-service-card">
-                <span class="home-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="13" rx="2" /><path d="M8 21h8M12 17v4M7 13l3-3 2.5 2.5L17 8" /></svg></span>
-                <h3>ციფრული მართვა</h3>
-                <p>გადახდები, დოკუმენტები და კორპუსის ინფორმაცია ონლაინ კაბინეტში, რომელიც ყველა მობინადრისთვის ნებისმიერ დროს ხელმისაწვდომია.</p>
-              </li>
-              <li class="home-service-card">
-                <span class="home-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12.5a7.5 7.5 0 0 1-11 6.6L4 20l1-4.3A7.5 7.5 0 1 1 20 12.5Z" /><path d="M9 11h6M9 14.5h4" /></svg></span>
-                <h3>მობინადრეებთან კომუნიკაცია</h3>
-                <p>განცხადებები და კორპუსის ჩატი ყველა მობინადრეს ინფორმირებულს ტოვებს — არა მხოლოდ მათ, ვინც კრებას დაესწრო.</p>
-              </li>
-              <li class="home-service-card">
-                <span class="home-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Z" /><path d="M9 8h6M9 11.5h6M9 15h3" /></svg></span>
-                <h3>გამჭვირვალე ხარჯები</h3>
-                <p>ნახეთ, სად იხარჯება ყოველი ლარი: კორპუსის ბიუჯეტი, თითოეული გადახდა და მისი ისტორია ღიაა ყველა მობინადრისთვის.</p>
-              </li>
-              <li class="home-service-card">
-                <span class="home-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="9" width="16" height="11" rx="2" /><path d="M8 9V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V9" /><path d="m9.5 6.8 1.6 1.4 3.4-3" /><path d="M8 14h8" /></svg></span>
-                <h3>სწრაფი გადაწყვეტილებები</h3>
-                <p>ონლაინ გამოკითხვები და თანხმობები ცვლის კარდაკარ ხელმოწერების შეგროვებას. შედეგები ავტომატურად ითვლება.</p>
-              </li>
-            </ul>
-          </div>
-        </section>
-
-        <section id="cabinet" class="home-section home-section-muted" aria-labelledby="cabinet-title">
-          <div class="home-container home-cabinet-grid">
-            <div>
-              <header class="home-section-head home-section-head-start">
-                <p class="home-eyebrow">EndDeal-ის კაბინეტი</p>
-                <h2 id="cabinet-title">თქვენი კორპუსი — თქვენს ჯიბეში</h2>
-                <p class="home-section-lead">თითოეულ მობინადრეს აქვს პირადი კაბინეტი. კორპუსის შესახებ ყველაფერი ერთ ადგილასაა — ტელეფონიდან თუ კომპიუტერიდან.</p>
-              </header>
-              <ul class="home-feature-list">
-                <li>
-                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h16" /><path d="M7 16v-4M12 16V7M17 16v-7" /></svg></span>
-                  <div>
-                    <h3>გადახდები და ბიუჯეტი</h3>
-                    <p>გადაიხადეთ მომსახურების საფასური ონლაინ და თვალი ადევნეთ კორპუსის ბიუჯეტს თვეების მიხედვით.</p>
-                  </div>
-                </li>
-                <li>
-                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="9" width="16" height="11" rx="2" /><path d="M8 9V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V9" /><path d="m9.5 6.8 1.6 1.4 3.4-3" /><path d="M8 14h8" /></svg></span>
-                  <div>
-                    <h3>გამოკითხვები</h3>
-                    <p>მიიღეთ მონაწილეობა კორპუსის გადაწყვეტილებებში ტელეფონიდან და ნახეთ შედეგი გამოკითხვის დასრულებისთანავე.</p>
-                  </div>
-                </li>
-                <li>
-                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12.5a7.5 7.5 0 0 1-11 6.6L4 20l1-4.3A7.5 7.5 0 1 1 20 12.5Z" /><path d="M9 11h6M9 14.5h4" /></svg></span>
-                  <div>
-                    <h3>კორპუსის ჩატი</h3>
-                    <p>ერთი საერთო საუბარი მეზობლებისა და მართვის გუნდისთვის — ფოტოებითა და ხმოვანი შეტყობინებებით.</p>
-                  </div>
-                </li>
-                <li>
-                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2" /><path d="M3 10h18M7 15h4" /></svg></span>
-                  <div>
-                    <h3>დაშვების ბარათები</h3>
-                    <p>შეუკვეთეთ ლიფტის ბარათები, სამაჯურები და სტიკერები პირდაპირ კაბინეტიდან.</p>
-                  </div>
-                </li>
+        <section id="app" class="app-show" aria-labelledby="app-show-title">
+          <div class="home-container app-show-grid">
+            <div class="app-show-copy">
+              <p class="app-show-eyebrow"><span class="app-show-pulse" aria-hidden="true"></span>EndDeal-ის აპლიკაცია</p>
+              <h2 id="app-show-title">ჩამოტვირთეთ EndDeal‑ის აპლიკაცია</h2>
+              <p class="app-show-lead">ბიუჯეტი, გადახდები, კარის კოდი, გამოკითხვები და ჩატი — თქვენს ტელეფონში. უფასო ვერსია ყველა აბონენტს ეძლევა რეგისტრაციისას.</p>
+              <ul class="home-stores app-show-stores">
+                <li><a class="home-store" href="https://www.apple.com/app-store/" target="_blank" rel="noopener noreferrer">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11M7 10.5l5 5 5-5" /><path d="M5 19.5h14" /></svg>
+                  <span class="home-store-text"><small>ჩამოტვირთეთ</small><strong>App Store</strong></span>
+                  <span class="home-sr-only"> (იხსნება ახალ ჩანართში)</span>
+                </a></li>
+                <li><a class="home-store" href="https://play.google.com/store/apps" target="_blank" rel="noopener noreferrer">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11M7 10.5l5 5 5-5" /><path d="M5 19.5h14" /></svg>
+                  <span class="home-store-text"><small>ჩამოტვირთეთ</small><strong>Google Play</strong></span>
+                  <span class="home-sr-only"> (იხსნება ახალ ჩანართში)</span>
+                </a></li>
               </ul>
+              <div class="app-show-premium">
+                <span class="app-show-premium-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9Z" /></svg></span>
+                <div class="app-show-premium-text">
+                  <p class="app-show-premium-title">პრემიუმი</p>
+                  <p>QR კოდი, დაშვება ერთი შეხებით, ონლაინ კრებები და სხვა.</p>
+                </div>
+                <div class="app-show-premium-actions">
+                  <button type="button" class="app-show-subscribe" data-premium-open>პრემიუმის გამოწერა</button>
+                  <button type="button" class="app-show-compare" data-premium-open>რა განსხვავებაა?</button>
+                </div>
+              </div>
             </div>
-            <div class="home-mock" aria-hidden="true">
-              <div class="home-mock-bar"><span></span><span></span><span></span></div>
-              <div class="home-mock-body">
-                <div class="home-mock-side">
-                  <span class="is-active"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h16" /><path d="M7 16v-4M12 16V7M17 16v-7" /></svg>ბიუჯეტი</span>
-                  <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Z" /><path d="M9 8h6M9 11.5h6M9 15h3" /></svg>გადახდები</span>
-                  <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="9" width="16" height="11" rx="2" /><path d="M8 9V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V9" /><path d="m9.5 6.8 1.6 1.4 3.4-3" /><path d="M8 14h8" /></svg>გამოკითხვები</span>
-                  <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12.5a7.5 7.5 0 0 1-11 6.6L4 20l1-4.3A7.5 7.5 0 1 1 20 12.5Z" /><path d="M9 11h6M9 14.5h4" /></svg>ჩატი</span>
-                  <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8.5" r="3.5" /><path d="M2.5 20a6.5 6.5 0 0 1 13 0" /><path d="M16 5.2a3.5 3.5 0 0 1 0 6.6M18 14.3a6.5 6.5 0 0 1 3.5 5.7" /></svg>მეზობლები</span>
-                </div>
-                <div class="home-mock-main">
-                  <div class="home-mock-card">
-                    <div class="home-mock-card-head">
-                      <strong>კორპუსის ბიუჯეტი</strong>
-                      <span>2026</span>
-                    </div>
-                    <div class="home-mock-bars"><span style="height: 46%"></span><span style="height: 62%"></span><span style="height: 38%"></span><span style="height: 70%"></span><span style="height: 54%"></span><span style="height: 82%"></span><span style="height: 66%"></span><span style="height: 58%"></span><span style="height: 74%"></span><span style="height: 50%"></span><span style="height: 88%" class="is-peak"></span><span style="height: 64%"></span></div>
+            <div class="app-show-stage is-playing" data-showcase>
+              <div class="app-show-phone" aria-hidden="true">
+                <div class="app-show-screen" data-theme="light">
+                  <div class="app-show-view app-show-view-home" data-screen="home">
+                      <div class="asv-head"><strong>კორპუსის ბიუჯეტი</strong><span>2026</span></div>
+                      <div class="asv-card asv-bars"><span style="height: 42%; animation-delay: 0ms"></span><span style="height: 60%; animation-delay: 60ms"></span><span style="height: 36%; animation-delay: 120ms"></span><span style="height: 70%; animation-delay: 180ms"></span><span style="height: 52%; animation-delay: 240ms"></span><span style="height: 84%; animation-delay: 300ms"></span><span style="height: 64%; animation-delay: 360ms"></span><span style="height: 92%; animation-delay: 420ms" class="is-peak"></span></div>
+                      <div class="asv-card asv-row"><span class="asv-tag is-success">გადახდილი</span><strong>ყოველთვიური მომსახურება</strong></div>
+                      <div class="asv-card asv-row asv-notice"><span class="asv-notice-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18" rx="2" /><path d="M12 3v18M7 10l1.5-2L10 10M14 8l1.5 2L17 8" /></svg></span><span class="asv-notice-text"><small>განცხადება</small><strong>ხვალ 11:00-ზე ლიფტის შემოწმებაა.</strong></span></div>
+                      <div class="asv-pill"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5H18v3" /><rect x="4" y="8" width="16" height="11" rx="2.5" /><path d="M16 13.5h1.5" /></svg>ბალანსის შევსება</div>
                   </div>
-                  <div class="home-mock-row">
-                    <div class="home-mock-card">
-                      <span class="home-mock-tag">გამოკითხვა</span>
-                      <strong class="home-mock-title">სადარბაზოს კარის შეცვლა</strong>
-                      <div class="home-mock-progress"><span style="width: 66%"></span></div>
-                      <small>32-დან 21 ბინამ მისცა ხმა</small>
-                    </div>
-                    <div class="home-mock-card">
-                      <span class="home-mock-tag is-success">გადახდილი</span>
-                      <strong class="home-mock-title">ყოველთვიური მომსახურება</strong>
-                      <div class="home-mock-lines"><span></span><span></span></div>
-                    </div>
+                  <div class="app-show-view app-show-view-code" data-screen="code" hidden>
+                      <div class="asv-head"><strong>დაშვების კოდი</strong></div>
+                      <div class="asv-code"><span style="animation-delay: 0ms">•</span><span style="animation-delay: 90ms">•</span><span style="animation-delay: 180ms">•</span><span style="animation-delay: 270ms">•</span><span style="animation-delay: 360ms">•</span><span style="animation-delay: 450ms">•</span><span style="animation-delay: 540ms">•</span><span style="animation-delay: 630ms">•</span></div>
+                      <p class="asv-note">მოქმედებს 24 საათი</p>
+                      <div class="asv-card asv-row asv-locked"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="4" width="6" height="6" rx="1" /><rect x="14" y="4" width="6" height="6" rx="1" /><rect x="4" y="14" width="6" height="6" rx="1" /><path d="M14 14h2v2h-2zM18 18h2v2h-2zM18 14v2M14 18v2" /></svg><strong>QR კოდი</strong><span class="asv-tag">პრემიუმი</span></div>
                   </div>
+                  <div class="app-show-view app-show-view-building" data-screen="building" hidden>
+                      <div class="asv-head"><strong>ჩემი კორპუსი</strong></div>
+                      <div class="asv-card"><span class="asv-tag">გამოკითხვა</span><strong class="asv-title">სადარბაზოს კარის შეცვლა</strong><span class="asv-progress"><span></span></span><small>32-დან 21 ბინამ მისცა ხმა</small></div>
+                      <div class="asv-card asv-row"><span class="asv-avatars"><span></span><span></span><span></span><span></span></span><strong>მეზობლები</strong></div>
+                  </div>
+                  <div class="app-show-view app-show-view-chats" data-screen="chats" hidden>
+                      <div class="asv-head"><strong>კორპუსის ჩატი</strong></div>
+                      <div class="asv-chat">
+                        <p class="asv-bubble is-other"><small>მენეჯერი</small>ხვალ 11:00-ზე ლიფტის შემოწმებაა.</p>
+                        <p class="asv-bubble is-own">გმადლობთ, მივიღე!</p>
+                        <p class="asv-bubble is-other is-typing"><span></span><span></span><span></span></p>
+                      </div>
+                  </div>
+                  <div class="asv-tabs"><span class="is-active"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3.5 11 8.5-7 8.5 7" /><path d="M5.5 9.5V20h13V9.5" /><path d="M10 20v-5h4v5" /></svg></span><span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8" cy="15" r="4" /><path d="m10.8 12.2 8.2-8.2M16 7l2.5 2.5M14 9l2 2" /></svg></span><span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 21V5a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v16" /><path d="M16 9h2a2 2 0 0 1 2 2v10M3 21h18" /><path d="M8.5 7h1M11.5 7h1M8.5 10.5h1M11.5 10.5h1M8.5 14h1M11.5 14h1" /><path d="M9.5 21v-3h2v3" /></svg></span><span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12.5a7.5 7.5 0 0 1-11 6.6L4 20l1-4.3A7.5 7.5 0 1 1 20 12.5Z" /><path d="M9 11h6M9 14.5h4" /></svg></span></div>
                 </div>
+              </div>
+              <div class="app-show-switch" role="group" aria-label="აპლიკაციის ეკრანები">
+                <button type="button" aria-pressed="true" class="is-active" data-screen-button="0"><span class="app-show-switch-bar" aria-hidden="true"><span></span></span>მთავარი</button>
+                <button type="button" aria-pressed="false" data-screen-button="1"><span class="app-show-switch-bar" aria-hidden="true"><span></span></span>კოდი</button>
+                <button type="button" aria-pressed="false" data-screen-button="2"><span class="app-show-switch-bar" aria-hidden="true"><span></span></span>კორპუსი</button>
+                <button type="button" aria-pressed="false" data-screen-button="3"><span class="app-show-switch-bar" aria-hidden="true"><span></span></span>ჩატები</button>
               </div>
             </div>
           </div>
         </section>
 
-        <section id="how-it-works" class="home-section" aria-labelledby="how-title">
+        <section id="how-it-works" class="home-section how" aria-labelledby="how-title">
           <div class="home-container">
             <header class="home-section-head">
               <p class="home-eyebrow">როგორ მუშაობს</p>
-              <h2 id="how-title">შემოგვიერთდით ოთხ ნაბიჯში</h2>
-              <p class="home-section-lead">რეგისტრაციას რამდენიმე წუთი სჭირდება. საჭიროა მხოლოდ კორპუსის ID და ტელეფონი.</p>
+              <h2 id="how-title">როგორ ერთვება თქვენი კორპუსი EndDeal-ში</h2>
+              <p class="home-section-lead">ყველაფერი მოსახლეობის განცხადებით იწყება. შემდეგ ვსწავლობთ კორპუსს, ვაცნობთ შეთავაზებას და, თუ ორივე მხარე თანახმაა, კორპუსი ერთიან სისტემაში ერთვება.</p>
             </header>
-            <ol class="home-steps">
-              <li class="home-step">
-                <div class="home-step-top">
-                  <span class="home-step-number">1</span>
-                  <span class="home-step-line" aria-hidden="true"></span>
+            <ol class="how-process">
+              <li class="how-step">
+                <span class="how-step-marker" aria-hidden="true"><span class="how-step-number">01</span></span>
+                <div class="how-step-card">
+                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7Z" /></svg></span>
+                  <h3>განცხადება</h3>
+                  <p>მოსახლეობა ან თავმჯდომარე გვიგზავნის განცხადებას, რომ ჩვენი სერვისით არის დაინტერესებული.</p>
                 </div>
-                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 21V5a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v16" /><path d="M16 9h2a2 2 0 0 1 2 2v10M3 21h18" /><path d="M8.5 7h1M11.5 7h1M8.5 10.5h1M11.5 10.5h1M8.5 14h1M11.5 14h1" /><path d="M9.5 21v-3h2v3" /></svg></span>
-                <h3>იპოვეთ თქვენი კორპუსი</h3>
-                <p>დაიწყეთ კორპუსის ID-ით.</p>
               </li>
-              <li class="home-step">
-                <div class="home-step-top">
-                  <span class="home-step-number">2</span>
-                  <span class="home-step-line" aria-hidden="true"></span>
+              <li class="how-step">
+                <span class="how-step-marker" aria-hidden="true"><span class="how-step-number">02</span></span>
+                <div class="how-step-card">
+                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.6 3.5h2.6l1.4 4-2 1.3a12 12 0 0 0 6.6 6.6l1.3-2 4 1.4v2.6a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z" /></svg></span>
+                  <h3>დაკავშირება</h3>
+                  <p>შესაბამისი ჯგუფი გიკავშირდებათ და ვიზიტს ვგეგმავთ.</p>
                 </div>
-                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4" /><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0" /></svg></span>
-                <h3>შექმენით ანგარიში</h3>
-                <p>სახელი, პირადი ნომერი, ტელეფონი და ელფოსტა.</p>
               </li>
-              <li class="home-step">
-                <div class="home-step-top">
-                  <span class="home-step-number">3</span>
-                  <span class="home-step-line" aria-hidden="true"></span>
+              <li class="how-step">
+                <span class="how-step-marker" aria-hidden="true"><span class="how-step-number">03</span></span>
+                <div class="how-step-card">
+                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5" /><path d="m20 20-4.4-4.4" /></svg></span>
+                  <h3>კორპუსის შესწავლა</h3>
+                  <p>ადგილზე ვსწავლობთ კორპუსს: კარებს, ლიფტებს, სისტემებსა და საჭიროებებს.</p>
                 </div>
-                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3.5 11 8.5-7 8.5 7" /><path d="M5.5 9.5V20h13V9.5" /><path d="M10 20v-5h4v5" /></svg></span>
-                <h3>დაამატეთ ბინები</h3>
-                <p>თითოეულის სართული, ნომერი და ფართი, შემდეგ კი დაეთანხმეთ პირობებს.</p>
               </li>
-              <li class="home-step">
-                <div class="home-step-top">
-                  <span class="home-step-number">4</span>
-                  <span class="home-step-line" aria-hidden="true"></span>
+              <li class="how-step">
+                <span class="how-step-marker" aria-hidden="true"><span class="how-step-number">04</span></span>
+                <div class="how-step-card">
+                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="12" rx="1.5" /><path d="M12 16v4M8 20h8M7 12l3-3 2.5 2.5L17 7" /></svg></span>
+                  <h3>პრეზენტაცია</h3>
+                  <p>მოსახლეობას ვაცნობთ შეთავაზებას, პაკეტებსა და ფასებს.</p>
                 </div>
-                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.6 3.5h2.6l1.4 4-2 1.3a12 12 0 0 0 6.6 6.6l1.3-2 4 1.4v2.6a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z" /></svg></span>
-                <h3>დაადასტურეთ SMS-ით</h3>
-                <p>შეიყვანეთ გამოგზავნილი კოდი და თქვენი კაბინეტი მზადაა.</p>
+              </li>
+              <li class="how-step is-key">
+                <span class="how-step-marker" aria-hidden="true"><span class="how-step-number">05</span></span>
+                <div class="how-step-card">
+                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="9" r="6" /><path d="m9.5 9 1.7 1.7L14.5 7.5M8.5 14 7 21l5-2.5 5 2.5-1.5-7" /></svg></span>
+                  <h3>შეთანხმება და კორპუსის კოდი</h3>
+                  <p>თუ ორივე მხარეს სურს თანამშრომლობა, EndDeal კორპუსს ანიჭებს ინდივიდუალურ კოდს.</p>
+                  <span class="how-code" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 9h14M5 15h14M10 4 8 20M16 4l-2 16" /></svg><span>კორპუსის კოდი</span><span class="how-code-dots">• • • • • •</span></span>
+                </div>
+              </li>
+              <li class="how-step">
+                <span class="how-step-marker" aria-hidden="true"><span class="how-step-number">06</span></span>
+                <div class="how-step-card">
+                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8.5" r="3.5" /><path d="M2.5 20a6.5 6.5 0 0 1 13 0" /><path d="M16 5.2a3.5 3.5 0 0 1 0 6.6M18 14.3a6.5 6.5 0 0 1 3.5 5.7" /></svg></span>
+                  <h3>მაცხოვრებლები ერთიან სისტემაში</h3>
+                  <p>ამ კოდით ყველა მაცხოვრებელი რეგისტრირდება და კორპუსი ერთიან სისტემაში იყრის თავს.</p>
+                  <ol class="how-register" aria-label="რეგისტრაციის ნაბიჯები">
+                    <li><span>1</span>კორპუსის კოდი</li>
+                    <li><span>2</span>ანგარიში</li>
+                    <li><span>3</span>ბინები</li>
+                    <li><span>4</span>SMS-ით დადასტურება</li>
+                  </ol>
+                </div>
               </li>
             </ol>
-            <div class="home-steps-cta">
-              <a class="as-button home-cta-primary" href="https://endeal.ge/register">რეგისტრაციის დაწყება<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+            <div class="how-paths">
+              <div class="how-path">
+                <span class="home-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7Z" /></svg></span>
+                <div>
+                  <h3>კორპუსი ჯერ არ არის ჩართული?</h3>
+                  <p>გაგზავნეთ განცხადება და ჩვენ დაგიკავშირდებით.</p>
+                </div>
+                <a class="as-button home-cta-primary" href="#request" data-go-request>განაცხადის გაგზავნა<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+              </div>
+              <div class="how-path how-path-alt">
+                <span class="home-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8" cy="15" r="4" /><path d="m10.8 12.2 8.2-8.2M16 7l2.5 2.5M14 9l2 2" /></svg></span>
+                <div>
+                  <h3>კორპუსს უკვე აქვს კოდი?</h3>
+                  <p>დარეგისტრირდით ოთხ ნაბიჯში: კორპუსის კოდი, ანგარიში, ბინები და SMS-ით დადასტურება.</p>
+                </div>
+                <a class="as-button button-white home-cta-secondary" href="https://endeal.ge/register">რეგისტრაციის დაწყება</a>
+              </div>
             </div>
+          </div>
+        </section>
+
+        <section id="services" class="home-section home-section-muted services" aria-labelledby="services-title">
+          <div class="home-container">
+            <header class="home-section-head home-section-head-start services-head">
+              <div>
+                <p class="home-eyebrow">სერვისები</p>
+                <h2 id="services-title">ყველა სერვისი, რაც კორპუსს სჭირდება — ერთ სივრცეში</h2>
+                <p class="home-section-lead">სერვისებს ახორციელებენ პარტნიორი კომპანიები, EndDeal კი უზრუნველყოფს ორგანიზებასა და კოორდინაციას. ბევრი მათგანი შესაძლებელია გარანტიით.</p>
+              </div>
+              <p class="services-legend"><span class="services-tag">გარანტიით</span>შესაძლებელია გარანტიით</p>
+            </header>
+            <ul class="services-grid">
+              <li class="services-card">
+                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18" rx="2" /><path d="M12 3v18M7 10l1.5-2L10 10M14 8l1.5 2L17 8" /></svg></span>
+                <div class="services-card-body">
+                  <h3>ლიფტის სერვისი 24/7</h3>
+                  <p>გეგმური ინსპექტირება, პრევენციული შემოწმება და ხარვეზის ოპერატიული აღმოფხვრა.</p>
+                  <span class="services-tag">გარანტიით</span>
+                </div>
+              </li>
+              <li class="services-card">
+                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3.5s-5.5 6.2-5.5 10.2a5.5 5.5 0 0 0 11 0C17.5 9.7 12 3.5 12 3.5Z" /></svg></span>
+                <div class="services-card-body">
+                  <h3>წყლის ტუმბოს სერვისი</h3>
+                  <p>რეგულარული კონტროლი და პროფილაქტიკა — უწყვეტი წყალმომარაგებისა და სტაბილური წნევისთვის.</p>
+                  <span class="services-tag">გარანტიით</span>
+                </div>
+              </li>
+              <li class="services-card">
+                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 17.5h6M10 21h4" /><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.5 1.1 1.3 1.1 2.2v1.5h5V16c0-.9.4-1.7 1.1-2.2A6 6 0 0 0 12 3Z" /></svg></span>
+                <div class="services-card-body">
+                  <h3>განათების სისტემა</h3>
+                  <p>გადამწვარი ნათურებისა და მოძრაობის სენსორების დროული შეცვლა სადარბაზოსა და ეზოში.</p>
+                  <span class="services-tag">გარანტიით</span>
+                </div>
+              </li>
+              <li class="services-card">
+                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3.5 13.6 9 19 10.5 13.6 12 12 17.5 10.4 12 5 10.5 10.4 9Z" /><path d="M18.5 16v4M16.5 18h4" /></svg></span>
+                <div class="services-card-body">
+                  <h3>დასუფთავება</h3>
+                  <p>სადარბაზოს, კიბის უჯრედებისა და საერთო სივრცეების გეგმური დალაგება.</p>
+                </div>
+              </li>
+              <li class="services-card">
+                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="6" width="13" height="8" rx="2" /><path d="m16 9 5-2.5v7L16 11M7 14v3.5H3.5" /></svg></span>
+                <div class="services-card-body">
+                  <h3>სამეთვალყურეო კამერები</h3>
+                  <p>კამერების ტექნიკური მომსახურება — კორპუსისა და ეზოს უწყვეტი მეთვალყურეობისთვის.</p>
+                  <span class="services-tag">გარანტიით</span>
+                </div>
+              </li>
+              <li class="services-card">
+                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 3 5.5 13.5H12L11 21l7.5-10.5H12L13 3Z" /></svg></span>
+                <div class="services-card-body">
+                  <h3>ელექტროტექნიკური სამუშაოები</h3>
+                  <p>საერთო ელექტროქსელის შემოწმება, პროფილაქტიკა და შეკეთება.</p>
+                  <span class="services-tag">გარანტიით</span>
+                </div>
+              </li>
+              <li class="services-card">
+                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 9h8a4 4 0 0 1 4 4v8M3 5v8M11 21h8" /></svg></span>
+                <div class="services-card-body">
+                  <h3>სანტექნიკა და კანალიზაცია</h3>
+                  <p>საერთო ხაზების შემოწმება, მილების გაწმენდა და დაზიანების შეკეთება.</p>
+                  <span class="services-tag">გარანტიით</span>
+                </div>
+              </li>
+              <li class="services-card">
+                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21v-6M12 3 6.5 10H9l-3 4.5h12L15 10h2.5Z" /></svg></span>
+                <div class="services-card-body">
+                  <h3>ეზოს მოვლა</h3>
+                  <p>ეზოს ტერიტორიის რეგულარული დალაგება და დასუფთავება.</p>
+                </div>
+              </li>
+              <li class="services-card">
+                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 19c0-8 5.5-13 14-14 0 8.5-5 14-13 14M5 19l8-8" /></svg></span>
+                <div class="services-card-body">
+                  <h3>გაზონი და მცენარეები</h3>
+                  <p>გაზონის თიბვა, მორწყვა და მცენარეების სეზონური მოვლა.</p>
+                </div>
+              </li>
+              <li class="services-card">
+                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 21V8M3 21h4" /><rect x="3.5" y="6" width="3" height="4" rx="1" /><path d="M6.5 8H21v2.5H6.5" /></svg></span>
+                <div class="services-card-body">
+                  <h3>შლაგბაუმის სერვისი</h3>
+                  <p>შლაგბაუმის კონტროლი და შეკეთება — ეზოში მოწესრიგებული შესვლისთვის.</p>
+                  <span class="services-tag">გარანტიით</span>
+                </div>
+              </li>
+              <li class="services-card">
+                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.2 7.5 9.5 4.4-1.3 7.5-4.9 7.5-9.5V6L12 3Z" /><path d="m8.8 12.2 2.3 2.3 4.3-4.6" /></svg></span>
+                <div class="services-card-body">
+                  <h3>დაცვის სამსახური 24/7</h3>
+                  <p>კორპუსისა და ეზოს დაცვა დღე-ღამის განმავლობაში.</p>
+                </div>
+              </li>
+            </ul>
+            <div class="services-oneoff">
+              <h3>ერთჯერადი სამუშაოები</h3>
+              <ul>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>სადარბაზოს კარის დამზადება და მონტაჟი</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>შლაგბაუმის მონტაჟი</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>ავტოფარეხის რულონური და სექციური კარი</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>პარკირების დამცავი</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>სამეთვალყურეო კამერების მონტაჟი</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>ხელოსნის მომსახურება ბინაშიც</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section id="packages" class="home-section packages" aria-labelledby="packages-title">
+          <div class="home-container">
+            <header class="home-section-head">
+              <p class="home-eyebrow">პაკეტები</p>
+              <h2 id="packages-title">აირჩიეთ პაკეტი თქვენი კორპუსისთვის</h2>
+              <p class="home-section-lead">ყველა პაკეტში შედის დაშვების სისტემა უვადო გარანტიით, საერთო ბიუჯეტი და აპლიკაცია ყველა აბონენტისთვის.</p>
+            </header>
+            <div class="packages-grid">
+              <article class="packages-card packages-econom" aria-labelledby="pkg-econom">
+                <h3 id="pkg-econom">ეკონომი</h3>
+                <p class="packages-tagline">მათთვის, ვისაც სურს კორპუსის პრობლემების მარტივად მართვა.</p>
+                <div class="packages-price"><strong>35 ₾</strong><span>თვეში, დაშვების სისტემის ერთ მოწყობილობაზე</span></div>
+                <p class="packages-fee">საერთო ბიუჯეტის მომსახურება <strong>7%</strong></p>
+                <ul>
+                  <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>სადარბაზოს კარების აღჭურვა</li>
+                  <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>დაშვების სისტემა კარებსა და ლიფტებზე</li>
+                  <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>თანხების შეგროვების ავტომატიზაცია და საერთო ბიუჯეტი</li>
+                  <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>გადასახადების გადახდა საერთო ბიუჯეტიდან</li>
+                </ul>
+                <a class="as-button button-white home-cta-secondary packages-cta" href="#request" data-go-request>მოითხოვეთ შეთავაზება</a>
+              </article>
+              <article class="packages-card packages-premium" aria-labelledby="pkg-premium">
+                <h3 id="pkg-premium">პრემიუმი</h3>
+                <p class="packages-tagline">საყოფაცხოვრებო პროცესების მართვა მაღალტექნოლოგიური, ავტომატიზებული სისტემებით.</p>
+                <div class="packages-price"><strong>25 ₾</strong><span>თვეში, დაშვების სისტემის ერთ მოწყობილობაზე</span></div>
+                <p class="packages-fee">საერთო ბიუჯეტის მომსახურება <strong>10%</strong></p>
+                <ul>
+                  <li class="is-plus">ეკონომის ყველაფერი, პლუს:</li>
+                  <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>კარის მოწყობილობების მონტაჟი საჩუქრად</li>
+                  <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>სერვის-ასისტენტი — 3 სავალდებულო კატეგორია</li>
+                  <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>ხელოსნის უფასო კონსულტაცია, თვეში ერთხელ</li>
+                </ul>
+                <a class="as-button home-cta-primary packages-cta" href="#request" data-go-request>მოითხოვეთ შეთავაზება</a>
+              </article>
+              <article class="packages-card packages-luxury" aria-labelledby="pkg-luxury">
+                <h3 id="pkg-luxury">ლაქშერი</h3>
+                <p class="packages-tagline">კორპუსის მართვის სრული პარტნიორი — ყველა პროცესს ჩვენ ვმართავთ.</p>
+                <div class="packages-price"><strong class="packages-price-text">ინდივიდუალური</strong><span>თქვენს კორპუსზე მორგებული ფასი</span></div>
+                <ul>
+                  <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>EndDeal — თქვენი კორპუსის მენეჯერი</li>
+                  <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>სერვის-ასისტენტი — 5 სავალდებულო კატეგორია</li>
+                  <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>ხელოსნის უფასო წვრილმანი სამუშაო, თვეში ერთხელ</li>
+                  <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>იურიდიული მხარდაჭერა მუნიციპალურ საკითხებში</li>
+                </ul>
+                <a class="as-button button-white home-cta-secondary packages-cta" href="#request" data-go-request>მოითხოვეთ შეთავაზება</a>
+              </article>
+            </div>
+            <p class="packages-note">ერთჯერადი მონტაჟის ხარჯები შესაძლებელია განვადებით.</p>
           </div>
         </section>
 
@@ -363,34 +517,113 @@
         <section id="contact" class="home-section home-contact" aria-labelledby="contact-title">
           <div class="home-container">
             <header class="home-section-head">
-              <p class="home-eyebrow">კონტაქტი</p>
               <h2 id="contact-title">დაგვიკავშირდით თქვენი კორპუსის შესახებ</h2>
               <p class="home-section-lead">გაქვთ კითხვები EndDeal-ის ან შემოერთების შესახებ? მოგვწერეთ, დაგვირეკეთ ან გვეწვიეთ ოფისში.</p>
             </header>
-            <ul class="home-contact-grid">
-              <li><a class="home-contact-card" href="mailto:info@endeal.ge">
-                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m4 7 8 6 8-6" /></svg></span>
-                <span class="home-contact-label">ელფოსტა</span>
-                <span class="home-contact-value">info@endeal.ge</span>
-              </a></li>
-              <li><a class="home-contact-card" href="tel:+995322001111">
-                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.6 3.5h2.6l1.4 4-2 1.3a12 12 0 0 0 6.6 6.6l1.3-2 4 1.4v2.6a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z" /></svg></span>
-                <span class="home-contact-label">ტელეფონი</span>
-                <span class="home-contact-value">032 200 11 11</span>
-              </a></li>
-              <li><a class="home-contact-card" href="https://maps.app.goo.gl/MdGGYcoNe3Sxda3s6" target="_blank" rel="noopener noreferrer">
-                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z" /><circle cx="12" cy="10" r="2.4" /></svg></span>
-                <span class="home-contact-label">ოფისი</span>
-                <span class="home-contact-value">ვარკეთილი, ოჯალეშის ქუჩა №8</span>
-                <span class="home-contact-more">Google Maps-ზე ნახვა<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9" /><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4" /></svg><span class="home-sr-only"> (იხსნება ახალ ჩანართში)</span></span>
-              </a></li>
-            </ul>
-            <div class="home-final-cta">
-              <div>
-                <h2>მართეთ თქვენი კორპუსი EndDeal-ით</h2>
-                <p>დაარეგისტრირეთ ბინა და ნახეთ, როგორ უნდა იმართებოდეს თქვენი კორპუსი.</p>
+            <div class="home-contact-layout">
+            <div class="request-slot" data-request>
+              <form id="request" class="request-card request-form" novalidate aria-labelledby="request-title" data-endpoint="" data-email="info@endeal.ge" data-lang="ka" data-phone-length="9" data-msg-required="შეავსეთ ეს ველი" data-msg-phone="შეიყვანეთ 9-ნიშნა მობილურის ნომერი" data-msg-flats="მიუთითეთ ბინების რაოდენობა" data-msg-failed="განცხადება ვერ გაიგზავნა. სცადეთ თავიდან ან დაგვირეკეთ." data-subject="გაგზავნეთ განცხადება">
+                <div class="request-head">
+                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7Z" /></svg></span>
+                  <div>
+                    <h3 id="request-title">გაგზავნეთ განცხადება</h3>
+                    <p>შეავსეთ ფორმა და შესაბამისი ჯგუფი დაგიკავშირდებათ კორპუსის შესასწავლად.</p>
+                  </div>
+                </div>
+                <div class="error-box not-visible" data-form-error><p></p></div>
+                <div class="request-pair">
+                <div>
+                  <div class="text">
+                    <label for="request-name">სახელი და გვარი</label>
+                    <input id="request-name" type="text" class="text-input" name="name" autocomplete="name">
+                  </div>
+                  <div id="request-name-error" class="error-box not-visible" style="margin-top: -10px"><p></p></div>
+                </div>
+                <div>
+                  <div class="tel">
+                    <label for="request-phone">ტელეფონის ნომერი</label>
+                    <input id="request-phone" type="tel" class="text-input" name="phone" placeholder="5XX XX XX XX" maxlength="9" inputmode="tel" autocomplete="tel-national">
+                  </div>
+                  <div id="request-phone-error" class="error-box not-visible" style="margin-top: -10px"><p></p></div>
+                </div>
+                </div>
+                <div>
+                  <div class="text">
+                    <label for="request-address">კორპუსის მისამართი</label>
+                    <input id="request-address" type="text" class="text-input" name="address" placeholder="ქალაქი, ქუჩა, ნომერი" autocomplete="street-address">
+                  </div>
+                  <div id="request-address-error" class="error-box not-visible" style="margin-top: -10px"><p></p></div>
+                </div>
+                <div class="request-pair">
+                <div class="request-field">
+                  <label for="request-role">ვინ ხართ?</label>
+                  <div class="select-wrapper">
+                    <select id="request-role" name="role" class="placeholder-active">
+                      <option value="" disabled selected>აირჩიეთ</option>
+                      <option value="resident">მაცხოვრებელი</option>
+                      <option value="chair">ამხანაგობის თავმჯდომარე</option>
+                      <option value="other">სხვა</option>
+                    </select>
+                  </div>
+                  <div id="request-role-error" class="error-box not-visible"><p></p></div>
+                </div>
+                <div>
+                  <div class="text">
+                    <label for="request-flats">ბინების რაოდენობა</label>
+                    <input id="request-flats" type="text" class="text-input" name="flats" maxlength="4" inputmode="numeric">
+                  </div>
+                  <div id="request-flats-error" class="error-box not-visible" style="margin-top: -10px"><p></p></div>
+                </div>
+                </div>
+                <div class="request-field">
+                  <label for="request-package">რომელი პაკეტი გაინტერესებთ?</label>
+                  <div class="select-wrapper">
+                    <select id="request-package" name="package">
+                      <option value="unsure" selected>ჯერ არ ვიცი</option>
+                      <option value="econom">ეკონომი</option>
+                      <option value="premium">პრემიუმი</option>
+                      <option value="luxury">ლაქშერი</option>
+                    </select>
+                  </div>
+                  <div id="request-package-error" class="error-box not-visible"><p></p></div>
+                </div>
+                <div class="request-field">
+                  <label for="request-comment">კომენტარი (არასავალდებულო)</label>
+                  <textarea id="request-comment" name="comment" rows="3"></textarea>
+                </div>
+                <button type="submit" class="request-submit" data-label-sending="იგზავნება..."><span data-submit-label>განცხადების გაგზავნა</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" /></svg></button>
+                <p class="request-consent">გაგზავნით ეთანხმებით: <a href="privacy-policy.html">კონფიდენციალურობის პოლიტიკა</a></p>
+              </form>
+              <div class="request-card request-done" role="status" tabindex="-1" hidden data-request-done>
+                <span class="request-done-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg></span>
+                <h3>გმადლობთ! განცხადება მიღებულია</h3>
+                <p data-template="შესაბამისი ჯგუფი მალე დაგიკავშირდებათ ნომერზე {{phone}}."></p>
+                <ol class="request-next">
+                  <li class="is-done">განცხადება</li>
+                  <li>დაკავშირება</li>
+                  <li>კორპუსის შესწავლა</li>
+                </ol>
+                <button type="button" class="button-white home-cta-secondary" data-request-again>ახალი განცხადება</button>
               </div>
-              <a class="as-button home-cta-primary" href="https://endeal.ge/register">დაარეგისტრირეთ ბინა<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+            </div>
+              <ul class="home-contact-grid home-contact-stack">
+                <li><a class="home-contact-card" href="mailto:info@endeal.ge">
+                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m4 7 8 6 8-6" /></svg></span>
+                  <span class="home-contact-label">ელფოსტა</span>
+                  <span class="home-contact-value">info@endeal.ge</span>
+                </a></li>
+                <li><a class="home-contact-card" href="tel:+995322001111">
+                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.6 3.5h2.6l1.4 4-2 1.3a12 12 0 0 0 6.6 6.6l1.3-2 4 1.4v2.6a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z" /></svg></span>
+                  <span class="home-contact-label">ტელეფონი</span>
+                  <span class="home-contact-value">032 200 11 11</span>
+                </a></li>
+                <li><a class="home-contact-card" href="https://maps.app.goo.gl/MdGGYcoNe3Sxda3s6" target="_blank" rel="noopener noreferrer">
+                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z" /><circle cx="12" cy="10" r="2.4" /></svg></span>
+                  <span class="home-contact-label">ოფისი</span>
+                  <span class="home-contact-value">ვარკეთილი, ოჯალეშის ქუჩა №8</span>
+                  <span class="home-contact-more">Google Maps-ზე ნახვა<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9" /><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4" /></svg><span class="home-sr-only"> (იხსნება ახალ ჩანართში)</span></span>
+                </a></li>
+              </ul>
             </div>
           </div>
         </section>
@@ -411,7 +644,8 @@
               <div id="footer-list-company" class="footer-list-container collapsed">
                 <a href="about-us.html">ჩვენ შესახებ</a>
                 <a href="index.html#services">სერვისები</a>
-                <a href="index.html#cabinet">პროდუქტები</a>
+                <a href="index.html#packages">პაკეტები</a>
+                <a href="index.html#app">აპლიკაცია</a>
                 <a href="index.html#contact">კონტაქტი</a>
               </div>
             </div>
@@ -442,6 +676,44 @@
         </div>
         <div class="footer-bottom"><p>© 2026 შპს ენდეალი. ყველა უფლება დაცულია.</p></div>
       </footer>
+
+      <div class="modal-layout-overlay modal-layout-center" data-premium-modal>
+        <div class="modal-sheet-container" role="dialog" aria-modal="true" aria-labelledby="premium-title">
+          <div class="modal-sheet-header">
+            <h2 id="premium-title">აპლიკაციის პრემიუმ ვერსია</h2>
+            <button type="button" class="modal-close-x" aria-label="ახლა არა" data-premium-close>×</button>
+          </div>
+          <div class="modal-scrollable-body">
+            <div class="premium-hero">
+              <span class="premium-hero-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9Z" /></svg></span>
+              <div>
+                <p class="premium-price">3 ₾ <span>თვეში, აბონენტზე</span></p>
+                <p class="premium-lead">უფასო ვერსიის ყველა ფუნქცია + დახვეწილი ვიზუალი და გაუმჯობესებული შესაძლებლობები მაქსიმალური კომფორტისთვის.</p>
+              </div>
+            </div>
+            <ul class="premium-features">
+              <li><span class="premium-feature-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h16" /><path d="M7 16v-4M12 16V7M17 16v-7" /></svg></span>საერთო ბიუჯეტის დეტალური კონტროლი — ყოველი შემოსავალი და გასავალი</li>
+              <li><span class="premium-feature-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8" cy="15" r="4" /><path d="m10.8 12.2 8.2-8.2M16 7l2.5 2.5M14 9l2 2" /></svg></span>დაშვების სისტემების გააქტიურება ერთი კლიკით</li>
+              <li><span class="premium-feature-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 9h14M5 15h14M10 4 8 20M16 4l-2 16" /></svg></span>4-ნიშნა კოდი დაშვების სისტემისთვის — 24-საათიანი ან 5-წუთიანი</li>
+              <li><span class="premium-feature-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="4" width="6" height="6" rx="1" /><rect x="14" y="4" width="6" height="6" rx="1" /><rect x="4" y="14" width="6" height="6" rx="1" /><path d="M14 14h2v2h-2zM18 18h2v2h-2zM18 14v2M14 18v2" /></svg></span>QR კოდის შექმნა დაშვების სისტემისთვის</li>
+              <li><span class="premium-feature-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="12" rx="1.5" /><path d="M12 16v4M8 20h8M7 12l3-3 2.5 2.5L17 7" /></svg></span>ონლაინ კრების დაგეგმვა პირდაპირ ჩატიდან</li>
+              <li><span class="premium-feature-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12.5a7.5 7.5 0 0 1-11 6.6L4 20l1-4.3A7.5 7.5 0 1 1 20 12.5Z" /><path d="M9 11h6M9 14.5h4" /></svg></span>მცირე ჯგუფები და ჩატი კომპანიის წარმომადგენელთან</li>
+              <li><span class="premium-feature-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8.5" r="3.5" /><path d="M2.5 20a6.5 6.5 0 0 1 13 0" /><path d="M16 5.2a3.5 3.5 0 0 1 0 6.6M18 14.3a6.5 6.5 0 0 1 3.5 5.7" /></svg></span>მეზობლების მოძიება ბინის ნომრით, სახელით ან სართულით</li>
+              <li><span class="premium-feature-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="9" width="16" height="11" rx="2" /><path d="M8 9V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V9" /><path d="m9.5 6.8 1.6 1.4 3.4-3" /><path d="M8 14h8" /></svg></span>გამოკითხვის წამოწყების უფლება</li>
+            </ul>
+            <p class="premium-free"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>უფასო ვერსიაში უკვე შედის: ბიუჯეტის ბალანსი, გადახდები, 8-ნიშნა კოდი, ციფრული გასაღების შეკვეთა, ჩატი და გამოკითხვები.</p>
+          </div>
+          <div class="modal-sheet-footer">
+            <div class="premium-footer">
+              <p class="premium-login-note">გამოსაწერად შედით თქვენს კაბინეტში.</p>
+              <div class="premium-actions">
+                <button type="button" class="button-white premium-later" data-premium-close>ახლა არა</button>
+                <a class="as-button premium-subscribe" href="https://endeal.ge/" data-premium-primary>შესვლა და გამოწერა</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
     <script src="assets/js/site.js" defer></script>
   </body>

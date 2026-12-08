@@ -175,3 +175,39 @@ a.as-button.button-white:hover {
 .doc-toc-list a[aria-current="location"] {
   color: var(--accent-text-color);
 }
+
+/* Round 10 main page -------------------------------------------------------
+   The redesign's request, offer and subscribe actions are <button>s; here the
+   ones that go somewhere are links, so they take the button rules too. */
+.how-path a.as-button {
+  grid-area: action;
+  justify-self: start;
+}
+a.as-button.packages-cta {
+  width: 100%;
+}
+.premium-actions a.as-button {
+  border-radius: var(--radius-pill);
+}
+a.as-button.premium-subscribe,
+a.as-button.premium-subscribe:hover {
+  background: var(--gold-gradient);
+  color: #1b1403;
+}
+a.as-button.premium-subscribe:hover {
+  filter: brightness(1.05);
+  box-shadow: var(--shadow-gold);
+}
+@media (max-width: 769px) {
+  .how-path a.as-button {
+    justify-self: stretch;
+    width: 100%;
+  }
+}
+
+/* The phone's screens and the request card's two states are all in the page;
+   the script shows one at a time with the hidden attribute. */
+.app-show-view[hidden],
+.request-card[hidden] {
+  display: none;
+}

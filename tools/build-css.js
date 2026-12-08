@@ -8,38 +8,55 @@ const path = require('path')
 const root = path.join(__dirname, '..')
 const source = fs.readFileSync(path.join(__dirname, '_redesign.css'), 'utf8')
 
-// [section to keep, the section that follows it in the source]
+// The source files to keep, in the order they appear in the source. Each runs
+// to the next "/* <file>.css */" header.
 const SECTIONS = [
-  ['src/theme.css', 'src/index.css'],
-  ['src/index.css', 'src/components/BorderedContainer.css'],
-  ['src/components/Dropdown.css', 'src/components/ErrorBox.css'],
-  ['src/components/Footer.css', 'src/components/Nav.css'],
-  ['src/components/Nav.css', 'src/components/Login/LoginModal.css'],
-  ['src/pages/MainPage.css', 'src/components/TosDocument.css'],
-  ['src/components/TosDocument.css', 'src/pages/AboutUs.css'],
-  ['src/pages/AboutUs.css', 'src/pages/Register/RegisterIndex.css'],
-  ['src/components/landing/ContactSection.css', 'src/components/landing/landing.css'],
-  ['src/components/landing/landing.css', 'src/pages/Register/RegisterLayout.css'],
+  'src/theme.css',
+  'src/index.css',
+  'src/components/CloseButton.css',
+  'src/components/Dropdown.css',
+  'src/components/ErrorBox.css',
+  'src/components/Input/Input.css',
+  'src/components/Input/InputSelect.css',
+  'src/components/Modal/Modal.css',
+  'src/components/Modal/ModalHeader.css',
+  'src/components/Modal/ModalFooter.css',
+  'src/components/Modal/ModalScrollableBody.css',
+  'src/components/Footer.css',
+  'src/components/Nav.css',
+  'src/pages/MainPage.css',
+  'src/components/TosDocument.css',
+  'src/pages/AboutUs.css',
+  'src/components/landing/AppShowcase.css',
+  'src/components/landing/BuildingRequestForm.css',
+  'src/components/landing/ContactSection.css',
+  'src/components/landing/HowItWorks.css',
+  'src/components/landing/PackagesTeaser.css',
+  'src/components/landing/PremiumModal.css',
+  'src/components/landing/ServiceList.css',
+  'src/components/landing/StoreButtons.css',
+  'src/components/landing/landing.css',
 ]
 
 const marker = (name) => `/* ${name} */`
+const HEADER = /^\/\* [^\s*]+\.css \*\/$/gm
 
-const slice = (name, next) => {
+const slice = (name) => {
   const start = source.indexOf(marker(name))
   if (start < 0) throw new Error(`missing section: ${name}`)
-  const end = source.indexOf(marker(next), start + 1)
-  if (end < 0) throw new Error(`missing end marker: ${next}`)
-  return source.slice(start, end).trimEnd()
+  HEADER.lastIndex = start + 1
+  const next = HEADER.exec(source)
+  return source.slice(start, next ? next.index : source.length).trimEnd()
 }
 
-const parts = SECTIONS.map(([name, next]) => slice(name, next))
+const parts = SECTIONS.map(slice)
 const additions = fs.readFileSync(path.join(root, 'src', 'css', 'additions.css'), 'utf8').trimEnd()
 
 const css = `/* Endeal public pages - static build.
    Everything above the "Static site additions" section is the redesigned
-   stylesheet from the Endeal Pages Redesign (round 7), copied verbatim:
-   theme tokens, base elements, dropdown, footer, nav, main page, legal
-   documents, about us and the landing bits. Rebuild with: npm run build */
+   stylesheet from the Endeal Pages Redesign (round 10), copied verbatim:
+   theme tokens, base elements, dropdown, inputs, modal, footer, nav, main
+   page, legal documents, about us and the landing components. Rebuild with: npm run build */
 
 ${parts.join('\n\n')}
 

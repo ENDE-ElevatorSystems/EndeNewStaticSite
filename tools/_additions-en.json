@@ -24,7 +24,9 @@
     "language": "Language",
     "menu": "Menu",
     "cabinet": "Cabinet",
-    "skip": "Skip to content"
+    "skip": "Skip to content",
+    "packages": "Packages",
+    "app": "App"
   },
   "footer": {
     "tagline": "Building maintenance and management for multi-apartment residential complexes in Georgia.",
@@ -46,61 +48,73 @@
         "maintenance": "Elevator and building maintenance",
         "payments": "Online payments and a transparent budget",
         "community": "Polls and a chat for the whole building"
-      }
+      },
+      "request": "Apply for your building",
+      "hasCode": "Your building already has a code?"
     },
     "services": {
       "eyebrow": "Services",
-      "title": "Everything your building needs, from one company",
-      "lead": "We go beyond traditional building management: day-to-day operation, technical maintenance, security, digital management and communication with residents work as one system.",
-      "items": {
-        "maintenance": {
-          "title": "Technical maintenance",
-          "text": "Elevators and building systems looked after by the team that installs them, with preventive checks that stop breakdowns before they start."
+      "title": "Every service your building needs, in one place",
+      "lead": "Services are carried out by partner companies; EndDeal organises and coordinates them. Many come with a warranty.",
+      "warranty": "With warranty",
+      "warrantyNote": "can come with a warranty",
+      "oneOffTitle": "One-off work",
+      "list": {
+        "lift": {
+          "title": "Lift service 24/7",
+          "text": "Scheduled inspections, preventive checks and fast repairs."
+        },
+        "pump": {
+          "title": "Water pump service",
+          "text": "Regular checks and maintenance for steady water supply and pressure."
+        },
+        "lighting": {
+          "title": "Lighting",
+          "text": "Burnt-out bulbs and motion sensors replaced promptly, in the entrance and the yard."
+        },
+        "cleaning": {
+          "title": "Cleaning",
+          "text": "Scheduled cleaning of the entrance, stairwells and shared spaces."
+        },
+        "cctv": {
+          "title": "CCTV cameras",
+          "text": "Camera maintenance for round-the-clock monitoring of the building and yard."
+        },
+        "electrical": {
+          "title": "Electrical work",
+          "text": "Checks, maintenance and repairs of the shared wiring."
+        },
+        "plumbing": {
+          "title": "Plumbing and sewage",
+          "text": "Checks of shared pipes, unblocking and repairs."
+        },
+        "yard": {
+          "title": "Yard care",
+          "text": "Regular tidying and cleaning of the yard."
+        },
+        "lawn": {
+          "title": "Lawn and plants",
+          "text": "Mowing, watering and seasonal care of plants."
+        },
+        "barrier": {
+          "title": "Barrier gate",
+          "text": "Barrier checks and repairs, for orderly access to the yard."
         },
         "security": {
-          "title": "Security systems",
-          "text": "Intercoms, access cards and entrance security, managed in one place instead of by a dozen contractors."
-        },
-        "digital": {
-          "title": "Digital management",
-          "text": "Payments, documents and building information in an online cabinet that every resident can open, any time."
-        },
-        "communication": {
-          "title": "Resident communication",
-          "text": "Announcements and a building chat keep every resident informed, not just the ones at the meeting."
-        },
-        "transparency": {
-          "title": "Transparent expenses",
-          "text": "See where every lari goes: the building budget, each payment and its history, open to all residents."
-        },
-        "decisions": {
-          "title": "Faster decisions",
-          "text": "Online polls and approvals replace chasing signatures door to door. Results are counted automatically."
+          "title": "Security 24/7",
+          "text": "The building and yard guarded day and night."
         }
+      },
+      "oneOff": {
+        "door": "Entrance doors made and fitted",
+        "barrier": "Barrier installation",
+        "garage": "Roller and sectional garage doors",
+        "parking": "Parking guards",
+        "cameras": "CCTV installation",
+        "handyman": "A handyman, in your flat too"
       }
     },
     "cabinet": {
-      "eyebrow": "The EndDeal cabinet",
-      "title": "Your building, in your pocket",
-      "lead": "Every resident gets a personal cabinet. Everything about the building is in one place, open from a phone or a computer.",
-      "features": {
-        "payments": {
-          "title": "Payments and budget",
-          "text": "Pay for services online and follow the building budget month by month."
-        },
-        "polls": {
-          "title": "Polls",
-          "text": "Vote on building decisions from your phone and see the result as soon as it closes."
-        },
-        "chat": {
-          "title": "Building chat",
-          "text": "One conversation for neighbours and management, with photos and voice messages."
-        },
-        "cards": {
-          "title": "Access cards",
-          "text": "Order elevator cards, wristbands and stickers straight from the cabinet."
-        }
-      },
       "mock": {
         "budget": "Budget",
         "payments": "Payments",
@@ -117,26 +131,50 @@
     },
     "how": {
       "eyebrow": "How it works",
-      "title": "Join in four steps",
-      "lead": "Registration takes a few minutes. All you need is your building ID and your phone.",
+      "title": "How your building joins EndDeal",
+      "lead": "It starts with a request from the residents. We then study the building, present our offer, and if both sides agree, the building joins one shared system.",
       "start": "Start registration",
-      "steps": {
-        "building": {
-          "title": "Find your building",
-          "text": "Start with your building ID."
+      "codeSample": "Building code",
+      "registerSteps": "Registration steps",
+      "process": {
+        "request": {
+          "title": "Request",
+          "text": "Residents or the chairperson send us a request saying they are interested."
         },
-        "account": {
-          "title": "Create your account",
-          "text": "Your name, personal ID, phone number and email."
+        "contact": {
+          "title": "We get in touch",
+          "text": "The right team calls you back and arranges a visit."
         },
-        "apartments": {
-          "title": "Add your apartments",
-          "text": "Floor, number and size of each one, then accept the terms."
+        "study": {
+          "title": "Building survey",
+          "text": "We study the building on site: doors, lifts, systems and what it needs."
         },
-        "confirm": {
-          "title": "Confirm by SMS",
-          "text": "Enter the code we text you and your cabinet is ready."
+        "presentation": {
+          "title": "Presentation",
+          "text": "We present the offer, packages and prices to the residents."
+        },
+        "agreement": {
+          "title": "Agreement and building code",
+          "text": "If both sides want to work together, EndDeal gives the building its own code."
+        },
+        "join": {
+          "title": "Residents join",
+          "text": "With that code every resident registers, and the building comes together in one system."
         }
+      },
+      "register": {
+        "building": "Building code",
+        "account": "Account",
+        "apartments": "Apartments",
+        "confirm": "SMS confirmation"
+      },
+      "pathNew": {
+        "title": "Building not on EndDeal yet?",
+        "text": "Send a request and we will get in touch."
+      },
+      "pathCode": {
+        "title": "Your building has a code?",
+        "text": "Register in four steps: building code, account, apartments, SMS confirmation."
       }
     },
     "why": {
@@ -179,14 +217,140 @@
       "map": "Open in Google Maps",
       "newTab": "(opens in a new tab)"
     },
-    "final": {
-      "title": "Bring your building to EndDeal",
-      "lead": "Register your apartment and see your building the way it should be managed.",
-      "titleIn": "Your cabinet is waiting",
-      "leadIn": "Payments, polls and the building chat are one click away."
-    },
     "meta": {
       "title": "Building management in Georgia"
+    },
+    "app": {
+      "title": "Get the EndDeal app",
+      "lead": "Your cabinet on your phone, wherever you are. Sign in with the same account you use on the website.",
+      "points": {
+        "pay": "Pay for services in a few taps",
+        "polls": "Vote in building polls",
+        "chat": "Chat with neighbours and management"
+      },
+      "appStoreLead": "Download on the",
+      "googlePlayLead": "Get it on",
+      "eyebrow": "The EndDeal app",
+      "lead2": "Budget, payments, door codes, polls and chat on your phone. Every resident gets the free version when they register.",
+      "premium": "Premium",
+      "per": "a month per resident",
+      "premiumLine": "QR codes, one-tap access, online meetings and more.",
+      "subscribe": "Subscribe to Premium",
+      "compare": "What's the difference?",
+      "screensLabel": "App screens",
+      "tabs": {
+        "home": "Home",
+        "code": "Code",
+        "building": "Building",
+        "chats": "Chats"
+      },
+      "screen": {
+        "topUp": "Top up balance",
+        "code": "Access code",
+        "valid": "Valid for 24 hours",
+        "qr": "QR code",
+        "building": "My building",
+        "chats": "Building chat",
+        "manager": "Manager",
+        "msg1": "Lift inspection tomorrow at 11:00.",
+        "msg2": "Thanks, got it!",
+        "notice": "Announcement"
+      }
+    },
+    "premium": {
+      "title": "Premium app",
+      "lead": "Everything in the free app, plus a refined look and extra features for maximum comfort.",
+      "features": {
+        "budget": "Detailed view of the shared budget: every income and expense",
+        "oneClick": "Open the access system with one tap",
+        "code4": "4-digit access codes, valid 24 hours or 5 minutes",
+        "qr": "QR codes for the access system",
+        "meeting": "Plan an online meeting straight from the chat",
+        "groups": "Small groups and a chat with the company",
+        "neighbours": "Find neighbours by flat number, name or floor",
+        "polls": "Start your own polls"
+      },
+      "free": "The free app already has: the budget balance, payments, an 8-digit code, ordering digital keys, chat and polls.",
+      "loginNote": "Log in to your cabinet to subscribe.",
+      "later": "Not now",
+      "subscribe": "Subscribe — {{price}}/month",
+      "loginToSubscribe": "Log in and subscribe"
+    },
+    "packages": {
+      "eyebrow": "Packages",
+      "title": "Choose a package for your building",
+      "lead": "Every package includes the access system with a lifetime warranty, the shared budget and the app for every resident.",
+      "per": "a month per access device",
+      "individual": "Individual",
+      "fee": "Shared budget service",
+      "cta": "Request an offer",
+      "note": "One-off installation costs can be paid in instalments.",
+      "econom": {
+        "name": "Econom",
+        "tagline": "For buildings that want their day-to-day handled simply.",
+        "features": {
+          "door": "Entrance doors equipped",
+          "access": "Access system on doors and lifts",
+          "budget": "Automatic collection and a shared budget",
+          "payments": "Bills paid from the shared budget"
+        }
+      },
+      "premium": {
+        "name": "Premium",
+        "tagline": "Day-to-day running with high-tech, automated systems.",
+        "features": {
+          "plus": "Everything in Econom, plus:",
+          "install": "Door devices installed free",
+          "assistant": "Service assistant: 3 core categories",
+          "handyman": "A free handyman visit for advice, once a month"
+        }
+      },
+      "luxury": {
+        "name": "Luxury",
+        "tagline": "A full partner: we run every process for you.",
+        "per": "priced for your building",
+        "features": {
+          "manager": "EndDeal as your building manager",
+          "assistant": "Service assistant: 5 core categories",
+          "repairs": "Free small repairs by a handyman, once a month",
+          "legal": "Legal support with the municipality and utilities"
+        }
+      }
+    },
+    "request": {
+      "title": "Send a request",
+      "lead": "Fill in the form and our team will call you to arrange a visit to the building.",
+      "name": "Full name",
+      "phone": "Phone number",
+      "address": "Building address",
+      "addressPlaceholder": "City, street, number",
+      "role": "You are",
+      "rolePlaceholder": "Choose",
+      "roles": {
+        "resident": "A resident",
+        "chair": "The HOA chairperson",
+        "other": "Other"
+      },
+      "flats": "Number of flats",
+      "package": "Which package interests you?",
+      "packages": {
+        "unsure": "Not sure yet"
+      },
+      "comment": "Comment (optional)",
+      "submit": "Send request",
+      "sending": "Sending...",
+      "consent": "By sending, you agree to the",
+      "again": "Send another",
+      "errors": {
+        "required": "Please fill this in",
+        "phone": "Enter a 9-digit mobile number",
+        "failed": "We couldn't send your request. Try again or call us.",
+        "flats": "Enter the number of flats"
+      },
+      "success": {
+        "title": "Thank you! We've got your request",
+        "text": "Our team will call you soon on {{phone}}."
+      }
     }
   },
   "register": {

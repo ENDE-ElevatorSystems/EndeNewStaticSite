@@ -3,8 +3,10 @@
 The Endeal public pages as plain HTML, CSS and JavaScript: no framework, no build
 needed to view them, ready to push to GitHub and serve with GitHub Pages.
 
-The look is the **round 7 redesign** from the *Endeal Pages Redesign* review
-(the one captured in the *Endeal Public Pages* design canvas). The copy, the
+The look and the main page are the **round 10 redesign** from the *Endeal Pages
+Redesign* review: hero, app advert with the premium sheet, how a building
+joins, the eleven services, the three packages, why EndDeal, and the request
+form beside the contacts. The copy, the
 legal texts and the design tokens come from the `EndeSite` repository.
 
 ## What is in the site
@@ -31,6 +33,12 @@ project path such as `https://user.github.io/repo/`.
   in the nav overrides it and the choice is remembered in `localStorage`.
 - The phone menu, the folding footer sections and the highlight in the legal
   pages' contents list.
+- On the main page: the app advert's phone plays its four screens (it pauses
+  under the pointer and stays still with reduced motion), the premium sheet,
+  and the building request form with the app's checks. With `requestEndpoint`
+  set in `tools/site.config.json` the form POSTs its JSON there; while it is
+  empty, sending opens an email to the contact address with the request filled
+  in.
 - Legal pages are rendered from the same Markdown the app uses, with the
   contents list, reading time, clause numbering and "other documents" footer.
 
@@ -71,8 +79,8 @@ npm run serve        # then open http://127.0.0.1:8099
 | The legal / about texts | `src/tos/<lng>/*.md` |
 | Colours, spacing, layout | the redesign part of `assets/css/site.css` comes from `tools/_redesign.css`; site-only rules live in `src/css/additions.css` |
 | Page structure, sections, order | `tools/build.js` |
-| Site URL, app URL, contact details | `tools/site.config.json` |
-| Behaviour (theme, menus) | `assets/js/site.js` (shipped as-is, not generated) |
+| Site URL, app URL, contact details, store links, request endpoint | `tools/site.config.json` |
+| Behaviour (theme, menus, app advert, premium sheet, request form) | `assets/js/site.js` (shipped as-is, not generated) |
 
 `assets/css/site.css` is generated: edit `src/css/additions.css` or
 `tools/_redesign.css`, never the built file.

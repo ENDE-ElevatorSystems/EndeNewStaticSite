@@ -45,7 +45,8 @@
           <div class="nav-center">
           <a href="index.html" aria-current="page">Home</a>
           <a href="index.html#services">Services</a>
-          <a href="index.html#cabinet">Products</a>
+          <a href="index.html#packages">Packages</a>
+          <a href="index.html#app">App</a>
           <a href="about-us.html">About Us</a>
           <a href="index.html#contact">Contact</a>
           </div>
@@ -78,7 +79,8 @@
                 <ul class="dropdown-menu dropdown-menu-right" style="top: 110%; left: auto; right: 0" data-dropdown-menu hidden>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="index.html#services">Services</a></li>
-                <li><a href="index.html#cabinet">Products</a></li>
+                <li><a href="index.html#packages">Packages</a></li>
+                <li><a href="index.html#app">App</a></li>
                 <li><a href="about-us.html">About Us</a></li>
                 <li><a href="index.html#contact">Contact</a></li>
                 <li><a href="https://endeal.ge/register">Register</a></li>
@@ -98,10 +100,13 @@
               <h1 id="home-hero-title" class="home-hero-title">A new standard for managing your building</h1>
               <p class="home-hero-lead">EndDeal brings maintenance, security, payments and resident communication for multi-apartment buildings into one place: professional, transparent and online.</p>
               <div class="home-hero-actions">
-                <a class="as-button home-cta-primary" href="https://endeal.ge/register">Register your apartment<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+                <a class="as-button home-cta-primary" href="#request" data-go-request>Apply for your building<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
                 <a class="as-button button-white home-cta-secondary" href="#how-it-works">How it works</a>
               </div>
-              <p class="home-hero-login">Already registered? <a class="home-text-link" href="https://endeal.ge/">Log in to your cabinet</a></p>
+              <div class="home-hero-links">
+                <p>Your building already has a code? <a class="home-text-link" href="https://endeal.ge/register">Register your apartment</a></p>
+                <p>Already registered? <a class="home-text-link" href="https://endeal.ge/">Log in to your cabinet</a></p>
+              </div>
             </div>
             <div class="home-hero-art">
               <svg class="home-hero-skyline" viewBox="0 0 4167 2084" xmlns="http://www.w3.org/2000/svg" focusable="false" role="img" aria-label="EndDeal">
@@ -149,172 +154,321 @@
           </div>
         </section>
 
-        <section id="services" class="home-section" aria-labelledby="services-title">
-          <div class="home-container">
-            <header class="home-section-head">
-              <p class="home-eyebrow">Services</p>
-              <h2 id="services-title">Everything your building needs, from one company</h2>
-              <p class="home-section-lead">We go beyond traditional building management: day-to-day operation, technical maintenance, security, digital management and communication with residents work as one system.</p>
-            </header>
-            <ul class="home-service-grid">
-              <li class="home-service-card">
-                <span class="home-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 6.5a4 4 0 0 0 5.2 5.2l-8.9 8.9a2.1 2.1 0 0 1-3-3l8.9-8.9a4 4 0 0 1-2.2-2.2Zm0 0L17 4l3 3-2.5 2.5" /></svg></span>
-                <h3>Technical maintenance</h3>
-                <p>Elevators and building systems looked after by the team that installs them, with preventive checks that stop breakdowns before they start.</p>
-              </li>
-              <li class="home-service-card">
-                <span class="home-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.2 7.5 9.5 4.4-1.3 7.5-4.9 7.5-9.5V6L12 3Z" /><path d="m8.8 12.2 2.3 2.3 4.3-4.6" /></svg></span>
-                <h3>Security systems</h3>
-                <p>Intercoms, access cards and entrance security, managed in one place instead of by a dozen contractors.</p>
-              </li>
-              <li class="home-service-card">
-                <span class="home-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="13" rx="2" /><path d="M8 21h8M12 17v4M7 13l3-3 2.5 2.5L17 8" /></svg></span>
-                <h3>Digital management</h3>
-                <p>Payments, documents and building information in an online cabinet that every resident can open, any time.</p>
-              </li>
-              <li class="home-service-card">
-                <span class="home-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12.5a7.5 7.5 0 0 1-11 6.6L4 20l1-4.3A7.5 7.5 0 1 1 20 12.5Z" /><path d="M9 11h6M9 14.5h4" /></svg></span>
-                <h3>Resident communication</h3>
-                <p>Announcements and a building chat keep every resident informed, not just the ones at the meeting.</p>
-              </li>
-              <li class="home-service-card">
-                <span class="home-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Z" /><path d="M9 8h6M9 11.5h6M9 15h3" /></svg></span>
-                <h3>Transparent expenses</h3>
-                <p>See where every lari goes: the building budget, each payment and its history, open to all residents.</p>
-              </li>
-              <li class="home-service-card">
-                <span class="home-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="9" width="16" height="11" rx="2" /><path d="M8 9V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V9" /><path d="m9.5 6.8 1.6 1.4 3.4-3" /><path d="M8 14h8" /></svg></span>
-                <h3>Faster decisions</h3>
-                <p>Online polls and approvals replace chasing signatures door to door. Results are counted automatically.</p>
-              </li>
-            </ul>
-          </div>
-        </section>
-
-        <section id="cabinet" class="home-section home-section-muted" aria-labelledby="cabinet-title">
-          <div class="home-container home-cabinet-grid">
-            <div>
-              <header class="home-section-head home-section-head-start">
-                <p class="home-eyebrow">The EndDeal cabinet</p>
-                <h2 id="cabinet-title">Your building, in your pocket</h2>
-                <p class="home-section-lead">Every resident gets a personal cabinet. Everything about the building is in one place, open from a phone or a computer.</p>
-              </header>
-              <ul class="home-feature-list">
-                <li>
-                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h16" /><path d="M7 16v-4M12 16V7M17 16v-7" /></svg></span>
-                  <div>
-                    <h3>Payments and budget</h3>
-                    <p>Pay for services online and follow the building budget month by month.</p>
-                  </div>
-                </li>
-                <li>
-                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="9" width="16" height="11" rx="2" /><path d="M8 9V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V9" /><path d="m9.5 6.8 1.6 1.4 3.4-3" /><path d="M8 14h8" /></svg></span>
-                  <div>
-                    <h3>Polls</h3>
-                    <p>Vote on building decisions from your phone and see the result as soon as it closes.</p>
-                  </div>
-                </li>
-                <li>
-                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12.5a7.5 7.5 0 0 1-11 6.6L4 20l1-4.3A7.5 7.5 0 1 1 20 12.5Z" /><path d="M9 11h6M9 14.5h4" /></svg></span>
-                  <div>
-                    <h3>Building chat</h3>
-                    <p>One conversation for neighbours and management, with photos and voice messages.</p>
-                  </div>
-                </li>
-                <li>
-                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2" /><path d="M3 10h18M7 15h4" /></svg></span>
-                  <div>
-                    <h3>Access cards</h3>
-                    <p>Order elevator cards, wristbands and stickers straight from the cabinet.</p>
-                  </div>
-                </li>
+        <section id="app" class="app-show" aria-labelledby="app-show-title">
+          <div class="home-container app-show-grid">
+            <div class="app-show-copy">
+              <p class="app-show-eyebrow"><span class="app-show-pulse" aria-hidden="true"></span>The EndDeal app</p>
+              <h2 id="app-show-title">Get the EndDeal app</h2>
+              <p class="app-show-lead">Budget, payments, door codes, polls and chat on your phone. Every resident gets the free version when they register.</p>
+              <ul class="home-stores app-show-stores">
+                <li><a class="home-store" href="https://www.apple.com/app-store/" target="_blank" rel="noopener noreferrer">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11M7 10.5l5 5 5-5" /><path d="M5 19.5h14" /></svg>
+                  <span class="home-store-text"><small>Download on the</small><strong>App Store</strong></span>
+                  <span class="home-sr-only"> (opens in a new tab)</span>
+                </a></li>
+                <li><a class="home-store" href="https://play.google.com/store/apps" target="_blank" rel="noopener noreferrer">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11M7 10.5l5 5 5-5" /><path d="M5 19.5h14" /></svg>
+                  <span class="home-store-text"><small>Get it on</small><strong>Google Play</strong></span>
+                  <span class="home-sr-only"> (opens in a new tab)</span>
+                </a></li>
               </ul>
+              <div class="app-show-premium">
+                <span class="app-show-premium-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9Z" /></svg></span>
+                <div class="app-show-premium-text">
+                  <p class="app-show-premium-title">Premium</p>
+                  <p>QR codes, one-tap access, online meetings and more.</p>
+                </div>
+                <div class="app-show-premium-actions">
+                  <button type="button" class="app-show-subscribe" data-premium-open>Subscribe to Premium</button>
+                  <button type="button" class="app-show-compare" data-premium-open>What's the difference?</button>
+                </div>
+              </div>
             </div>
-            <div class="home-mock" aria-hidden="true">
-              <div class="home-mock-bar"><span></span><span></span><span></span></div>
-              <div class="home-mock-body">
-                <div class="home-mock-side">
-                  <span class="is-active"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h16" /><path d="M7 16v-4M12 16V7M17 16v-7" /></svg>Budget</span>
-                  <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Z" /><path d="M9 8h6M9 11.5h6M9 15h3" /></svg>Payments</span>
-                  <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="9" width="16" height="11" rx="2" /><path d="M8 9V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V9" /><path d="m9.5 6.8 1.6 1.4 3.4-3" /><path d="M8 14h8" /></svg>Polls</span>
-                  <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12.5a7.5 7.5 0 0 1-11 6.6L4 20l1-4.3A7.5 7.5 0 1 1 20 12.5Z" /><path d="M9 11h6M9 14.5h4" /></svg>Chat</span>
-                  <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8.5" r="3.5" /><path d="M2.5 20a6.5 6.5 0 0 1 13 0" /><path d="M16 5.2a3.5 3.5 0 0 1 0 6.6M18 14.3a6.5 6.5 0 0 1 3.5 5.7" /></svg>Neighbours</span>
-                </div>
-                <div class="home-mock-main">
-                  <div class="home-mock-card">
-                    <div class="home-mock-card-head">
-                      <strong>Building budget</strong>
-                      <span>2026</span>
-                    </div>
-                    <div class="home-mock-bars"><span style="height: 46%"></span><span style="height: 62%"></span><span style="height: 38%"></span><span style="height: 70%"></span><span style="height: 54%"></span><span style="height: 82%"></span><span style="height: 66%"></span><span style="height: 58%"></span><span style="height: 74%"></span><span style="height: 50%"></span><span style="height: 88%" class="is-peak"></span><span style="height: 64%"></span></div>
+            <div class="app-show-stage is-playing" data-showcase>
+              <div class="app-show-phone" aria-hidden="true">
+                <div class="app-show-screen" data-theme="light">
+                  <div class="app-show-view app-show-view-home" data-screen="home">
+                      <div class="asv-head"><strong>Building budget</strong><span>2026</span></div>
+                      <div class="asv-card asv-bars"><span style="height: 42%; animation-delay: 0ms"></span><span style="height: 60%; animation-delay: 60ms"></span><span style="height: 36%; animation-delay: 120ms"></span><span style="height: 70%; animation-delay: 180ms"></span><span style="height: 52%; animation-delay: 240ms"></span><span style="height: 84%; animation-delay: 300ms"></span><span style="height: 64%; animation-delay: 360ms"></span><span style="height: 92%; animation-delay: 420ms" class="is-peak"></span></div>
+                      <div class="asv-card asv-row"><span class="asv-tag is-success">Paid</span><strong>Monthly service fee</strong></div>
+                      <div class="asv-card asv-row asv-notice"><span class="asv-notice-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18" rx="2" /><path d="M12 3v18M7 10l1.5-2L10 10M14 8l1.5 2L17 8" /></svg></span><span class="asv-notice-text"><small>Announcement</small><strong>Lift inspection tomorrow at 11:00.</strong></span></div>
+                      <div class="asv-pill"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5H18v3" /><rect x="4" y="8" width="16" height="11" rx="2.5" /><path d="M16 13.5h1.5" /></svg>Top up balance</div>
                   </div>
-                  <div class="home-mock-row">
-                    <div class="home-mock-card">
-                      <span class="home-mock-tag">Poll</span>
-                      <strong class="home-mock-title">Replace the entrance door</strong>
-                      <div class="home-mock-progress"><span style="width: 66%"></span></div>
-                      <small>21 of 32 apartments voted</small>
-                    </div>
-                    <div class="home-mock-card">
-                      <span class="home-mock-tag is-success">Paid</span>
-                      <strong class="home-mock-title">Monthly service fee</strong>
-                      <div class="home-mock-lines"><span></span><span></span></div>
-                    </div>
+                  <div class="app-show-view app-show-view-code" data-screen="code" hidden>
+                      <div class="asv-head"><strong>Access code</strong></div>
+                      <div class="asv-code"><span style="animation-delay: 0ms">•</span><span style="animation-delay: 90ms">•</span><span style="animation-delay: 180ms">•</span><span style="animation-delay: 270ms">•</span><span style="animation-delay: 360ms">•</span><span style="animation-delay: 450ms">•</span><span style="animation-delay: 540ms">•</span><span style="animation-delay: 630ms">•</span></div>
+                      <p class="asv-note">Valid for 24 hours</p>
+                      <div class="asv-card asv-row asv-locked"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="4" width="6" height="6" rx="1" /><rect x="14" y="4" width="6" height="6" rx="1" /><rect x="4" y="14" width="6" height="6" rx="1" /><path d="M14 14h2v2h-2zM18 18h2v2h-2zM18 14v2M14 18v2" /></svg><strong>QR code</strong><span class="asv-tag">Premium</span></div>
                   </div>
+                  <div class="app-show-view app-show-view-building" data-screen="building" hidden>
+                      <div class="asv-head"><strong>My building</strong></div>
+                      <div class="asv-card"><span class="asv-tag">Poll</span><strong class="asv-title">Replace the entrance door</strong><span class="asv-progress"><span></span></span><small>21 of 32 apartments voted</small></div>
+                      <div class="asv-card asv-row"><span class="asv-avatars"><span></span><span></span><span></span><span></span></span><strong>Neighbours</strong></div>
+                  </div>
+                  <div class="app-show-view app-show-view-chats" data-screen="chats" hidden>
+                      <div class="asv-head"><strong>Building chat</strong></div>
+                      <div class="asv-chat">
+                        <p class="asv-bubble is-other"><small>Manager</small>Lift inspection tomorrow at 11:00.</p>
+                        <p class="asv-bubble is-own">Thanks, got it!</p>
+                        <p class="asv-bubble is-other is-typing"><span></span><span></span><span></span></p>
+                      </div>
+                  </div>
+                  <div class="asv-tabs"><span class="is-active"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3.5 11 8.5-7 8.5 7" /><path d="M5.5 9.5V20h13V9.5" /><path d="M10 20v-5h4v5" /></svg></span><span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8" cy="15" r="4" /><path d="m10.8 12.2 8.2-8.2M16 7l2.5 2.5M14 9l2 2" /></svg></span><span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 21V5a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v16" /><path d="M16 9h2a2 2 0 0 1 2 2v10M3 21h18" /><path d="M8.5 7h1M11.5 7h1M8.5 10.5h1M11.5 10.5h1M8.5 14h1M11.5 14h1" /><path d="M9.5 21v-3h2v3" /></svg></span><span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12.5a7.5 7.5 0 0 1-11 6.6L4 20l1-4.3A7.5 7.5 0 1 1 20 12.5Z" /><path d="M9 11h6M9 14.5h4" /></svg></span></div>
                 </div>
+              </div>
+              <div class="app-show-switch" role="group" aria-label="App screens">
+                <button type="button" aria-pressed="true" class="is-active" data-screen-button="0"><span class="app-show-switch-bar" aria-hidden="true"><span></span></span>Home</button>
+                <button type="button" aria-pressed="false" data-screen-button="1"><span class="app-show-switch-bar" aria-hidden="true"><span></span></span>Code</button>
+                <button type="button" aria-pressed="false" data-screen-button="2"><span class="app-show-switch-bar" aria-hidden="true"><span></span></span>Building</button>
+                <button type="button" aria-pressed="false" data-screen-button="3"><span class="app-show-switch-bar" aria-hidden="true"><span></span></span>Chats</button>
               </div>
             </div>
           </div>
         </section>
 
-        <section id="how-it-works" class="home-section" aria-labelledby="how-title">
+        <section id="how-it-works" class="home-section how" aria-labelledby="how-title">
           <div class="home-container">
             <header class="home-section-head">
               <p class="home-eyebrow">How it works</p>
-              <h2 id="how-title">Join in four steps</h2>
-              <p class="home-section-lead">Registration takes a few minutes. All you need is your building ID and your phone.</p>
+              <h2 id="how-title">How your building joins EndDeal</h2>
+              <p class="home-section-lead">It starts with a request from the residents. We then study the building, present our offer, and if both sides agree, the building joins one shared system.</p>
             </header>
-            <ol class="home-steps">
-              <li class="home-step">
-                <div class="home-step-top">
-                  <span class="home-step-number">1</span>
-                  <span class="home-step-line" aria-hidden="true"></span>
+            <ol class="how-process">
+              <li class="how-step">
+                <span class="how-step-marker" aria-hidden="true"><span class="how-step-number">01</span></span>
+                <div class="how-step-card">
+                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7Z" /></svg></span>
+                  <h3>Request</h3>
+                  <p>Residents or the chairperson send us a request saying they are interested.</p>
                 </div>
-                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 21V5a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v16" /><path d="M16 9h2a2 2 0 0 1 2 2v10M3 21h18" /><path d="M8.5 7h1M11.5 7h1M8.5 10.5h1M11.5 10.5h1M8.5 14h1M11.5 14h1" /><path d="M9.5 21v-3h2v3" /></svg></span>
-                <h3>Find your building</h3>
-                <p>Start with your building ID.</p>
               </li>
-              <li class="home-step">
-                <div class="home-step-top">
-                  <span class="home-step-number">2</span>
-                  <span class="home-step-line" aria-hidden="true"></span>
+              <li class="how-step">
+                <span class="how-step-marker" aria-hidden="true"><span class="how-step-number">02</span></span>
+                <div class="how-step-card">
+                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.6 3.5h2.6l1.4 4-2 1.3a12 12 0 0 0 6.6 6.6l1.3-2 4 1.4v2.6a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z" /></svg></span>
+                  <h3>We get in touch</h3>
+                  <p>The right team calls you back and arranges a visit.</p>
                 </div>
-                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4" /><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0" /></svg></span>
-                <h3>Create your account</h3>
-                <p>Your name, personal ID, phone number and email.</p>
               </li>
-              <li class="home-step">
-                <div class="home-step-top">
-                  <span class="home-step-number">3</span>
-                  <span class="home-step-line" aria-hidden="true"></span>
+              <li class="how-step">
+                <span class="how-step-marker" aria-hidden="true"><span class="how-step-number">03</span></span>
+                <div class="how-step-card">
+                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5" /><path d="m20 20-4.4-4.4" /></svg></span>
+                  <h3>Building survey</h3>
+                  <p>We study the building on site: doors, lifts, systems and what it needs.</p>
                 </div>
-                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3.5 11 8.5-7 8.5 7" /><path d="M5.5 9.5V20h13V9.5" /><path d="M10 20v-5h4v5" /></svg></span>
-                <h3>Add your apartments</h3>
-                <p>Floor, number and size of each one, then accept the terms.</p>
               </li>
-              <li class="home-step">
-                <div class="home-step-top">
-                  <span class="home-step-number">4</span>
-                  <span class="home-step-line" aria-hidden="true"></span>
+              <li class="how-step">
+                <span class="how-step-marker" aria-hidden="true"><span class="how-step-number">04</span></span>
+                <div class="how-step-card">
+                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="12" rx="1.5" /><path d="M12 16v4M8 20h8M7 12l3-3 2.5 2.5L17 7" /></svg></span>
+                  <h3>Presentation</h3>
+                  <p>We present the offer, packages and prices to the residents.</p>
                 </div>
-                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.6 3.5h2.6l1.4 4-2 1.3a12 12 0 0 0 6.6 6.6l1.3-2 4 1.4v2.6a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z" /></svg></span>
-                <h3>Confirm by SMS</h3>
-                <p>Enter the code we text you and your cabinet is ready.</p>
+              </li>
+              <li class="how-step is-key">
+                <span class="how-step-marker" aria-hidden="true"><span class="how-step-number">05</span></span>
+                <div class="how-step-card">
+                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="9" r="6" /><path d="m9.5 9 1.7 1.7L14.5 7.5M8.5 14 7 21l5-2.5 5 2.5-1.5-7" /></svg></span>
+                  <h3>Agreement and building code</h3>
+                  <p>If both sides want to work together, EndDeal gives the building its own code.</p>
+                  <span class="how-code" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 9h14M5 15h14M10 4 8 20M16 4l-2 16" /></svg><span>Building code</span><span class="how-code-dots">• • • • • •</span></span>
+                </div>
+              </li>
+              <li class="how-step">
+                <span class="how-step-marker" aria-hidden="true"><span class="how-step-number">06</span></span>
+                <div class="how-step-card">
+                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8.5" r="3.5" /><path d="M2.5 20a6.5 6.5 0 0 1 13 0" /><path d="M16 5.2a3.5 3.5 0 0 1 0 6.6M18 14.3a6.5 6.5 0 0 1 3.5 5.7" /></svg></span>
+                  <h3>Residents join</h3>
+                  <p>With that code every resident registers, and the building comes together in one system.</p>
+                  <ol class="how-register" aria-label="Registration steps">
+                    <li><span>1</span>Building code</li>
+                    <li><span>2</span>Account</li>
+                    <li><span>3</span>Apartments</li>
+                    <li><span>4</span>SMS confirmation</li>
+                  </ol>
+                </div>
               </li>
             </ol>
-            <div class="home-steps-cta">
-              <a class="as-button home-cta-primary" href="https://endeal.ge/register">Start registration<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+            <div class="how-paths">
+              <div class="how-path">
+                <span class="home-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7Z" /></svg></span>
+                <div>
+                  <h3>Building not on EndDeal yet?</h3>
+                  <p>Send a request and we will get in touch.</p>
+                </div>
+                <a class="as-button home-cta-primary" href="#request" data-go-request>Apply for your building<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+              </div>
+              <div class="how-path how-path-alt">
+                <span class="home-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8" cy="15" r="4" /><path d="m10.8 12.2 8.2-8.2M16 7l2.5 2.5M14 9l2 2" /></svg></span>
+                <div>
+                  <h3>Your building has a code?</h3>
+                  <p>Register in four steps: building code, account, apartments, SMS confirmation.</p>
+                </div>
+                <a class="as-button button-white home-cta-secondary" href="https://endeal.ge/register">Start registration</a>
+              </div>
             </div>
+          </div>
+        </section>
+
+        <section id="services" class="home-section home-section-muted services" aria-labelledby="services-title">
+          <div class="home-container">
+            <header class="home-section-head home-section-head-start services-head">
+              <div>
+                <p class="home-eyebrow">Services</p>
+                <h2 id="services-title">Every service your building needs, in one place</h2>
+                <p class="home-section-lead">Services are carried out by partner companies; EndDeal organises and coordinates them. Many come with a warranty.</p>
+              </div>
+              <p class="services-legend"><span class="services-tag">With warranty</span>can come with a warranty</p>
+            </header>
+            <ul class="services-grid">
+              <li class="services-card">
+                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18" rx="2" /><path d="M12 3v18M7 10l1.5-2L10 10M14 8l1.5 2L17 8" /></svg></span>
+                <div class="services-card-body">
+                  <h3>Lift service 24/7</h3>
+                  <p>Scheduled inspections, preventive checks and fast repairs.</p>
+                  <span class="services-tag">With warranty</span>
+                </div>
+              </li>
+              <li class="services-card">
+                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3.5s-5.5 6.2-5.5 10.2a5.5 5.5 0 0 0 11 0C17.5 9.7 12 3.5 12 3.5Z" /></svg></span>
+                <div class="services-card-body">
+                  <h3>Water pump service</h3>
+                  <p>Regular checks and maintenance for steady water supply and pressure.</p>
+                  <span class="services-tag">With warranty</span>
+                </div>
+              </li>
+              <li class="services-card">
+                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 17.5h6M10 21h4" /><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.5 1.1 1.3 1.1 2.2v1.5h5V16c0-.9.4-1.7 1.1-2.2A6 6 0 0 0 12 3Z" /></svg></span>
+                <div class="services-card-body">
+                  <h3>Lighting</h3>
+                  <p>Burnt-out bulbs and motion sensors replaced promptly, in the entrance and the yard.</p>
+                  <span class="services-tag">With warranty</span>
+                </div>
+              </li>
+              <li class="services-card">
+                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3.5 13.6 9 19 10.5 13.6 12 12 17.5 10.4 12 5 10.5 10.4 9Z" /><path d="M18.5 16v4M16.5 18h4" /></svg></span>
+                <div class="services-card-body">
+                  <h3>Cleaning</h3>
+                  <p>Scheduled cleaning of the entrance, stairwells and shared spaces.</p>
+                </div>
+              </li>
+              <li class="services-card">
+                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="6" width="13" height="8" rx="2" /><path d="m16 9 5-2.5v7L16 11M7 14v3.5H3.5" /></svg></span>
+                <div class="services-card-body">
+                  <h3>CCTV cameras</h3>
+                  <p>Camera maintenance for round-the-clock monitoring of the building and yard.</p>
+                  <span class="services-tag">With warranty</span>
+                </div>
+              </li>
+              <li class="services-card">
+                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 3 5.5 13.5H12L11 21l7.5-10.5H12L13 3Z" /></svg></span>
+                <div class="services-card-body">
+                  <h3>Electrical work</h3>
+                  <p>Checks, maintenance and repairs of the shared wiring.</p>
+                  <span class="services-tag">With warranty</span>
+                </div>
+              </li>
+              <li class="services-card">
+                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 9h8a4 4 0 0 1 4 4v8M3 5v8M11 21h8" /></svg></span>
+                <div class="services-card-body">
+                  <h3>Plumbing and sewage</h3>
+                  <p>Checks of shared pipes, unblocking and repairs.</p>
+                  <span class="services-tag">With warranty</span>
+                </div>
+              </li>
+              <li class="services-card">
+                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21v-6M12 3 6.5 10H9l-3 4.5h12L15 10h2.5Z" /></svg></span>
+                <div class="services-card-body">
+                  <h3>Yard care</h3>
+                  <p>Regular tidying and cleaning of the yard.</p>
+                </div>
+              </li>
+              <li class="services-card">
+                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 19c0-8 5.5-13 14-14 0 8.5-5 14-13 14M5 19l8-8" /></svg></span>
+                <div class="services-card-body">
+                  <h3>Lawn and plants</h3>
+                  <p>Mowing, watering and seasonal care of plants.</p>
+                </div>
+              </li>
+              <li class="services-card">
+                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 21V8M3 21h4" /><rect x="3.5" y="6" width="3" height="4" rx="1" /><path d="M6.5 8H21v2.5H6.5" /></svg></span>
+                <div class="services-card-body">
+                  <h3>Barrier gate</h3>
+                  <p>Barrier checks and repairs, for orderly access to the yard.</p>
+                  <span class="services-tag">With warranty</span>
+                </div>
+              </li>
+              <li class="services-card">
+                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.2 7.5 9.5 4.4-1.3 7.5-4.9 7.5-9.5V6L12 3Z" /><path d="m8.8 12.2 2.3 2.3 4.3-4.6" /></svg></span>
+                <div class="services-card-body">
+                  <h3>Security 24/7</h3>
+                  <p>The building and yard guarded day and night.</p>
+                </div>
+              </li>
+            </ul>
+            <div class="services-oneoff">
+              <h3>One-off work</h3>
+              <ul>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>Entrance doors made and fitted</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>Barrier installation</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>Roller and sectional garage doors</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>Parking guards</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>CCTV installation</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>A handyman, in your flat too</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section id="packages" class="home-section packages" aria-labelledby="packages-title">
+          <div class="home-container">
+            <header class="home-section-head">
+              <p class="home-eyebrow">Packages</p>
+              <h2 id="packages-title">Choose a package for your building</h2>
+              <p class="home-section-lead">Every package includes the access system with a lifetime warranty, the shared budget and the app for every resident.</p>
+            </header>
+            <div class="packages-grid">
+              <article class="packages-card packages-econom" aria-labelledby="pkg-econom">
+                <h3 id="pkg-econom">Econom</h3>
+                <p class="packages-tagline">For buildings that want their day-to-day handled simply.</p>
+                <div class="packages-price"><strong>35 ₾</strong><span>a month per access device</span></div>
+                <p class="packages-fee">Shared budget service <strong>7%</strong></p>
+                <ul>
+                  <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>Entrance doors equipped</li>
+                  <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>Access system on doors and lifts</li>
+                  <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>Automatic collection and a shared budget</li>
+                  <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>Bills paid from the shared budget</li>
+                </ul>
+                <a class="as-button button-white home-cta-secondary packages-cta" href="#request" data-go-request>Request an offer</a>
+              </article>
+              <article class="packages-card packages-premium" aria-labelledby="pkg-premium">
+                <h3 id="pkg-premium">Premium</h3>
+                <p class="packages-tagline">Day-to-day running with high-tech, automated systems.</p>
+                <div class="packages-price"><strong>25 ₾</strong><span>a month per access device</span></div>
+                <p class="packages-fee">Shared budget service <strong>10%</strong></p>
+                <ul>
+                  <li class="is-plus">Everything in Econom, plus:</li>
+                  <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>Door devices installed free</li>
+                  <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>Service assistant: 3 core categories</li>
+                  <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>A free handyman visit for advice, once a month</li>
+                </ul>
+                <a class="as-button home-cta-primary packages-cta" href="#request" data-go-request>Request an offer</a>
+              </article>
+              <article class="packages-card packages-luxury" aria-labelledby="pkg-luxury">
+                <h3 id="pkg-luxury">Luxury</h3>
+                <p class="packages-tagline">A full partner: we run every process for you.</p>
+                <div class="packages-price"><strong class="packages-price-text">Individual</strong><span>priced for your building</span></div>
+                <ul>
+                  <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>EndDeal as your building manager</li>
+                  <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>Service assistant: 5 core categories</li>
+                  <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>Free small repairs by a handyman, once a month</li>
+                  <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>Legal support with the municipality and utilities</li>
+                </ul>
+                <a class="as-button button-white home-cta-secondary packages-cta" href="#request" data-go-request>Request an offer</a>
+              </article>
+            </div>
+            <p class="packages-note">One-off installation costs can be paid in instalments.</p>
           </div>
         </section>
 
@@ -363,34 +517,113 @@
         <section id="contact" class="home-section home-contact" aria-labelledby="contact-title">
           <div class="home-container">
             <header class="home-section-head">
-              <p class="home-eyebrow">Contact</p>
               <h2 id="contact-title">Talk to us about your building</h2>
               <p class="home-section-lead">Questions about EndDeal or about joining? Write, call or visit our office.</p>
             </header>
-            <ul class="home-contact-grid">
-              <li><a class="home-contact-card" href="mailto:info@endeal.ge">
-                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m4 7 8 6 8-6" /></svg></span>
-                <span class="home-contact-label">Email</span>
-                <span class="home-contact-value">info@endeal.ge</span>
-              </a></li>
-              <li><a class="home-contact-card" href="tel:+995322001111">
-                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.6 3.5h2.6l1.4 4-2 1.3a12 12 0 0 0 6.6 6.6l1.3-2 4 1.4v2.6a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z" /></svg></span>
-                <span class="home-contact-label">Phone</span>
-                <span class="home-contact-value">032 200 11 11</span>
-              </a></li>
-              <li><a class="home-contact-card" href="https://maps.app.goo.gl/MdGGYcoNe3Sxda3s6" target="_blank" rel="noopener noreferrer">
-                <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z" /><circle cx="12" cy="10" r="2.4" /></svg></span>
-                <span class="home-contact-label">Office</span>
-                <span class="home-contact-value">Varketili, Ojaleshi Street №8</span>
-                <span class="home-contact-more">Open in Google Maps<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9" /><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4" /></svg><span class="home-sr-only"> (opens in a new tab)</span></span>
-              </a></li>
-            </ul>
-            <div class="home-final-cta">
-              <div>
-                <h2>Bring your building to EndDeal</h2>
-                <p>Register your apartment and see your building the way it should be managed.</p>
+            <div class="home-contact-layout">
+            <div class="request-slot" data-request>
+              <form id="request" class="request-card request-form" novalidate aria-labelledby="request-title" data-endpoint="" data-email="info@endeal.ge" data-lang="en" data-phone-length="9" data-msg-required="Please fill this in" data-msg-phone="Enter a 9-digit mobile number" data-msg-flats="Enter the number of flats" data-msg-failed="We couldn't send your request. Try again or call us." data-subject="Send a request">
+                <div class="request-head">
+                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7Z" /></svg></span>
+                  <div>
+                    <h3 id="request-title">Send a request</h3>
+                    <p>Fill in the form and our team will call you to arrange a visit to the building.</p>
+                  </div>
+                </div>
+                <div class="error-box not-visible" data-form-error><p></p></div>
+                <div class="request-pair">
+                <div>
+                  <div class="text">
+                    <label for="request-name">Full name</label>
+                    <input id="request-name" type="text" class="text-input" name="name" autocomplete="name">
+                  </div>
+                  <div id="request-name-error" class="error-box not-visible" style="margin-top: -10px"><p></p></div>
+                </div>
+                <div>
+                  <div class="tel">
+                    <label for="request-phone">Phone number</label>
+                    <input id="request-phone" type="tel" class="text-input" name="phone" placeholder="5XX XX XX XX" maxlength="9" inputmode="tel" autocomplete="tel-national">
+                  </div>
+                  <div id="request-phone-error" class="error-box not-visible" style="margin-top: -10px"><p></p></div>
+                </div>
+                </div>
+                <div>
+                  <div class="text">
+                    <label for="request-address">Building address</label>
+                    <input id="request-address" type="text" class="text-input" name="address" placeholder="City, street, number" autocomplete="street-address">
+                  </div>
+                  <div id="request-address-error" class="error-box not-visible" style="margin-top: -10px"><p></p></div>
+                </div>
+                <div class="request-pair">
+                <div class="request-field">
+                  <label for="request-role">You are</label>
+                  <div class="select-wrapper">
+                    <select id="request-role" name="role" class="placeholder-active">
+                      <option value="" disabled selected>Choose</option>
+                      <option value="resident">A resident</option>
+                      <option value="chair">The HOA chairperson</option>
+                      <option value="other">Other</option>
+                    </select>
+                  </div>
+                  <div id="request-role-error" class="error-box not-visible"><p></p></div>
+                </div>
+                <div>
+                  <div class="text">
+                    <label for="request-flats">Number of flats</label>
+                    <input id="request-flats" type="text" class="text-input" name="flats" maxlength="4" inputmode="numeric">
+                  </div>
+                  <div id="request-flats-error" class="error-box not-visible" style="margin-top: -10px"><p></p></div>
+                </div>
+                </div>
+                <div class="request-field">
+                  <label for="request-package">Which package interests you?</label>
+                  <div class="select-wrapper">
+                    <select id="request-package" name="package">
+                      <option value="unsure" selected>Not sure yet</option>
+                      <option value="econom">Econom</option>
+                      <option value="premium">Premium</option>
+                      <option value="luxury">Luxury</option>
+                    </select>
+                  </div>
+                  <div id="request-package-error" class="error-box not-visible"><p></p></div>
+                </div>
+                <div class="request-field">
+                  <label for="request-comment">Comment (optional)</label>
+                  <textarea id="request-comment" name="comment" rows="3"></textarea>
+                </div>
+                <button type="submit" class="request-submit" data-label-sending="Sending..."><span data-submit-label>Send request</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" /></svg></button>
+                <p class="request-consent">By sending, you agree to the <a href="privacy-policy.html">Privacy policy</a></p>
+              </form>
+              <div class="request-card request-done" role="status" tabindex="-1" hidden data-request-done>
+                <span class="request-done-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg></span>
+                <h3>Thank you! We've got your request</h3>
+                <p data-template="Our team will call you soon on {{phone}}."></p>
+                <ol class="request-next">
+                  <li class="is-done">Request</li>
+                  <li>We get in touch</li>
+                  <li>Building survey</li>
+                </ol>
+                <button type="button" class="button-white home-cta-secondary" data-request-again>Send another</button>
               </div>
-              <a class="as-button home-cta-primary" href="https://endeal.ge/register">Register your apartment<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+            </div>
+              <ul class="home-contact-grid home-contact-stack">
+                <li><a class="home-contact-card" href="mailto:info@endeal.ge">
+                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m4 7 8 6 8-6" /></svg></span>
+                  <span class="home-contact-label">Email</span>
+                  <span class="home-contact-value">info@endeal.ge</span>
+                </a></li>
+                <li><a class="home-contact-card" href="tel:+995322001111">
+                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.6 3.5h2.6l1.4 4-2 1.3a12 12 0 0 0 6.6 6.6l1.3-2 4 1.4v2.6a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z" /></svg></span>
+                  <span class="home-contact-label">Phone</span>
+                  <span class="home-contact-value">032 200 11 11</span>
+                </a></li>
+                <li><a class="home-contact-card" href="https://maps.app.goo.gl/MdGGYcoNe3Sxda3s6" target="_blank" rel="noopener noreferrer">
+                  <span class="home-icon home-icon-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z" /><circle cx="12" cy="10" r="2.4" /></svg></span>
+                  <span class="home-contact-label">Office</span>
+                  <span class="home-contact-value">Varketili, Ojaleshi Street №8</span>
+                  <span class="home-contact-more">Open in Google Maps<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9" /><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4" /></svg><span class="home-sr-only"> (opens in a new tab)</span></span>
+                </a></li>
+              </ul>
             </div>
           </div>
         </section>
@@ -411,7 +644,8 @@
               <div id="footer-list-company" class="footer-list-container collapsed">
                 <a href="about-us.html">About Us</a>
                 <a href="index.html#services">Services</a>
-                <a href="index.html#cabinet">Products</a>
+                <a href="index.html#packages">Packages</a>
+                <a href="index.html#app">App</a>
                 <a href="index.html#contact">Contact</a>
               </div>
             </div>
@@ -442,6 +676,44 @@
         </div>
         <div class="footer-bottom"><p>© 2026 EndDeal LLC. All rights reserved.</p></div>
       </footer>
+
+      <div class="modal-layout-overlay modal-layout-center" data-premium-modal>
+        <div class="modal-sheet-container" role="dialog" aria-modal="true" aria-labelledby="premium-title">
+          <div class="modal-sheet-header">
+            <h2 id="premium-title">Premium app</h2>
+            <button type="button" class="modal-close-x" aria-label="Not now" data-premium-close>×</button>
+          </div>
+          <div class="modal-scrollable-body">
+            <div class="premium-hero">
+              <span class="premium-hero-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9Z" /></svg></span>
+              <div>
+                <p class="premium-price">3 ₾ <span>a month per resident</span></p>
+                <p class="premium-lead">Everything in the free app, plus a refined look and extra features for maximum comfort.</p>
+              </div>
+            </div>
+            <ul class="premium-features">
+              <li><span class="premium-feature-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h16" /><path d="M7 16v-4M12 16V7M17 16v-7" /></svg></span>Detailed view of the shared budget: every income and expense</li>
+              <li><span class="premium-feature-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8" cy="15" r="4" /><path d="m10.8 12.2 8.2-8.2M16 7l2.5 2.5M14 9l2 2" /></svg></span>Open the access system with one tap</li>
+              <li><span class="premium-feature-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 9h14M5 15h14M10 4 8 20M16 4l-2 16" /></svg></span>4-digit access codes, valid 24 hours or 5 minutes</li>
+              <li><span class="premium-feature-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="4" width="6" height="6" rx="1" /><rect x="14" y="4" width="6" height="6" rx="1" /><rect x="4" y="14" width="6" height="6" rx="1" /><path d="M14 14h2v2h-2zM18 18h2v2h-2zM18 14v2M14 18v2" /></svg></span>QR codes for the access system</li>
+              <li><span class="premium-feature-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="12" rx="1.5" /><path d="M12 16v4M8 20h8M7 12l3-3 2.5 2.5L17 7" /></svg></span>Plan an online meeting straight from the chat</li>
+              <li><span class="premium-feature-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12.5a7.5 7.5 0 0 1-11 6.6L4 20l1-4.3A7.5 7.5 0 1 1 20 12.5Z" /><path d="M9 11h6M9 14.5h4" /></svg></span>Small groups and a chat with the company</li>
+              <li><span class="premium-feature-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8.5" r="3.5" /><path d="M2.5 20a6.5 6.5 0 0 1 13 0" /><path d="M16 5.2a3.5 3.5 0 0 1 0 6.6M18 14.3a6.5 6.5 0 0 1 3.5 5.7" /></svg></span>Find neighbours by flat number, name or floor</li>
+              <li><span class="premium-feature-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="9" width="16" height="11" rx="2" /><path d="M8 9V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V9" /><path d="m9.5 6.8 1.6 1.4 3.4-3" /><path d="M8 14h8" /></svg></span>Start your own polls</li>
+            </ul>
+            <p class="premium-free"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7" /></svg>The free app already has: the budget balance, payments, an 8-digit code, ordering digital keys, chat and polls.</p>
+          </div>
+          <div class="modal-sheet-footer">
+            <div class="premium-footer">
+              <p class="premium-login-note">Log in to your cabinet to subscribe.</p>
+              <div class="premium-actions">
+                <button type="button" class="button-white premium-later" data-premium-close>Not now</button>
+                <a class="as-button premium-subscribe" href="https://endeal.ge/" data-premium-primary>Log in and subscribe</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
     <script src="../assets/js/site.js" defer></script>
   </body>
